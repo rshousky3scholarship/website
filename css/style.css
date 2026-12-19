@@ -355,10 +355,10 @@ section { padding: 72px 0; }
 }
 
 /* ---------- Sponsors ---------- */
-.sponsor-tier { margin-bottom: 0; }
-.sponsor-top {
+.sponsor-tier, .no-app-tier { margin-bottom: 0; }
+.sponsor-top, .no-app-top {
   background: var(--white);
-  border: 1px solid var(--gold-pale);
+  border: 1px solid var(--parchment);
   border-radius: var(--radius);
   padding: 40px;
   display: flex;
