@@ -48,6 +48,7 @@ function renderHeader(activeKey) {
 const FOOTER_LINKS = [
   { href: 'who-we-are.html', label: 'Who We Are', key: 'who-we-are' },
 /*  { href: 'recipients.html', label: 'Past Recipients', key: 'recipients' }, */
+  { href: 'sponsors.html', label: 'Our Sponsors', key: 'sponsors' },
   { href: 'events.html', label: 'Events', key: 'events' },
   { href: 'gallery.html', label: 'Gallery', key: 'gallery' },
   { href: 'nominate.html', label: 'Nominate', key: 'nominate' },
