@@ -23,7 +23,7 @@ function renderHeader(activeKey) {
   el.innerHTML = `
     <div class="nav-row">
       <a href="index.html" class="brand">
-        <img src="images/logo-horizontal.png" alt="Ronald A. Shousky III Memorial Scholarship">
+        <img src="images/logos/logo-horizontal.png" alt="Ronald A. Shousky III Memorial Scholarship">
       </a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -68,7 +68,7 @@ function renderFooter(activeKey) {
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img src="images/logo-horizontal-white.png" alt="Ronald A. Shousky III Memorial Scholarship">
+          <img src="images/logos/logo-horizontal-white.png" alt="Ronald A. Shousky III Memorial Scholarship">
           <p style="color:#B9C6DA; max-width:34ch;">Honoring Ronnie&rsquo;s legacy of faith, compassion, service, and resilience by providing financial assistance to students pursuing a Catholic high school education.</p>
         </div>
         <div>
