@@ -774,3 +774,45 @@ html.lb-open { overflow: hidden; }
   .sponsor-top .mark { height: auto; width: 100%; }
   .sponsor-top .mark img { width: 100%; height: auto; max-height: 260px; object-fit: cover; }
 }
+
+/* ---------- Contact Form Confirmation ---------- */
+.form-success { text-align: center; padding: 44px 34px; }
+.form-success:focus { outline: none; }
+.form-success .check {
+  width: 60px; height: 60px; margin: 0 auto 18px;
+  border-radius: 50%;
+  background: var(--gold-pale);
+  color: var(--navy);
+  display: grid; place-items: center;
+}
+.form-success h3 { margin-bottom: 0.4em; }
+.form-success .btn { margin-top: 10px; }
+.form-error { color: #9B1C1C; font-size: 0.9rem; font-weight: 600; margin: 0 0 14px; }
+.form-preview-note { margin-top: 14px; padding: 10px 14px; border: 1.5px dashed var(--parchment-line); border-radius: var(--radius); }
+
+/* ---------- File attachment field ---------- */
+input[type="file"] {
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1.5px dashed var(--parchment-line);
+  border-radius: var(--radius);
+  background: var(--parchment);
+}
+input[type="file"]::file-selector-button {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--navy);
+  background: var(--white);
+  border: 1.5px solid var(--navy);
+  border-radius: var(--radius);
+  padding: 8px 14px;
+  margin-right: 12px;
+  cursor: pointer;
+}
+input[type="file"]::file-selector-button:hover { background: var(--navy); color: var(--white); }
+.file-hint { margin: 0 0 18px; }
