@@ -196,6 +196,86 @@ function initCarousels() {
   });
 }
 
+function initContactForm() {
+  const form = document.getElementById('contact-form');
+  const done = document.getElementById('form-success');
+  if (!form || !done) return;
+  const errorEl = document.getElementById('form-error');
+  const submitBtn = document.getElementById('form-submit');
+  const previewNote = document.getElementById('form-preview-note');
+  const resetBtn = document.getElementById('form-reset');
+
+  // Attachments: limits are checked here before anything is sent.
+  const MAX_FILES = 5;
+  const MAX_MB = 10;
+  const fileInput = document.getElementById('attachment');
+  const fileError = document.getElementById('file-error');
+
+  function filesOk() {
+    if (!fileInput || !fileError) return true;
+    fileError.hidden = true;
+    const files = Array.from(fileInput.files);
+    let msg = '';
+    if (files.length > MAX_FILES) {
+      msg = `Please attach no more than ${MAX_FILES} files.`;
+    } else {
+      const big = files.find(f => f.size > MAX_MB * 1024 * 1024);
+      if (big) msg = `"${big.name}" is larger than ${MAX_MB} MB.`;
+    }
+    if (msg) { fileError.textContent = msg; fileError.hidden = false; return false; }
+    return true;
+  }
+  fileInput && fileInput.addEventListener('change', () => { if (!filesOk()) fileInput.value = ''; });
+
+  function showThanks(sent) {
+    form.reset();
+    form.hidden = true;
+    errorEl.hidden = true;
+    fileError && (fileError.hidden = true);
+    previewNote.hidden = sent;   // "preview only" note appears when nothing was really sent
+    done.hidden = false;
+    done.focus();
+  }
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    errorEl.hidden = true;
+    if (!filesOk()) return;
+    const action = (form.getAttribute('action') || '').trim();
+
+    // Not connected to a form service yet: preview the confirmation only.
+    if (!action || action === '#') {
+      showThanks(false);
+      return;
+    }
+
+    submitBtn.disabled = true;
+    const label = submitBtn.textContent;
+    submitBtn.textContent = 'Sending\u2026';
+    try {
+      const res = await fetch(action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { Accept: 'application/json' },
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      showThanks(true);
+    } catch (err) {
+      errorEl.hidden = false;   // keep what they typed so nothing is lost
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = label;
+    }
+  });
+
+  resetBtn && resetBtn.addEventListener('click', () => {
+    done.hidden = true;
+    form.hidden = false;
+    const first = form.querySelector('input, textarea');
+    first && first.focus();
+  });
+}
+
 function initFaqAccordion() {
   document.querySelectorAll('.faq-item').forEach(item => {
     const btn = item.querySelector('.faq-question');
@@ -214,4 +294,5 @@ document.addEventListener('DOMContentLoaded', () => {
   renderFooter(activeKey);
   initCarousels();
   initFaqAccordion();
+  initContactForm();
 });
