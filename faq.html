@@ -7,6 +7,9 @@
 <meta name="description" content="Frequently asked questions about the Ronald A. Shousky III Memorial Scholarship.">
 <link rel="icon" type="image/png" href="images/logos/favicon.png">
 <link rel="stylesheet" href="css/style.css">
+<script src="js/main.js"></script>
+<script src="https://forminit.com/sdk/v1/forminit.js"></script>
+<script src="js/faq.js"></script>
 </head>
 <body data-page="faq">
 
@@ -100,24 +103,25 @@
         <h2>We'd love to hear from you.</h2>
         <p>Email us directly at <a href="mailto:rshousky3scholarship@gmail.com">rshousky3scholarship@gmail.com</a>, or send a message below.</p>
       </div>
-      <form class="form-card" id="contact-form" action="https://formspree.io/f/xzeganyk" method="POST" enctype="multipart/form-data">
+      <form class="form-card" id="message-form" action="https://forminit.com/f/yjk412mvrnc" method="POST" enctype="multipart/form-data">
         <label for="name">Your Name *</label>
-        <input type="text" id="name" name="name" autocomplete="name" required>
+        <input type="text" id="name" name="fi-sender-fullName" autocomplete="name" required>
 
         <label for="email">Email *</label>
-        <input type="email" id="email" name="email" autocomplete="email" required>
+        <input type="email" id="email" name="fi-sender-email" autocomplete="email" required>
 
         <label for="source">How did you hear about us?</label>
-        <input type="text" id="source" name="source">
+        <input type="text" id="source" name="fi-source">
 
-        <label for="message">Message</label>
-        <textarea id="message" name="message" required></textarea>
+        <label for="message">Message *</label>
+        <textarea id="message" name="fi-text-message"></textarea>
 
-        <!--label for="attachment">Attach Files (optional)</label>
-        <input type="file" id="attachment" name="attachment" multiple accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.heic">
+        <label for="attachment">Attach Files (Optional)</label>
+        <input type="file" id="attachment" name="fi-file-attachments[]" multiple accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.heic">
+        <ul class="file-list" id="file-list" aria-live="polite" hidden></ul>
         <p class="small file-hint">PDF, Word, or image files. Up to 5 files, 10 MB each.</p>
-        <p class="form-error" id="file-error" role="alert" hidden></p-->
-        
+        <p class="form-error" id="file-error" role="alert" hidden></p>
+
         <p class="form-error" id="form-error" role="alert" hidden>Sorry, something went wrong, and your message was not sent. Please try again, or email us directly.</p>
         <button type="submit" class="btn btn-primary" id="form-submit">Send</button>
       </form>
@@ -135,7 +139,6 @@
 </main>
 
 <footer class="site-footer" id="site-footer"></footer>
-
-<script src="js/main.js"></script>
+  
 </body>
 </html>
