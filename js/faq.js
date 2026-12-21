@@ -9,8 +9,8 @@ function initMessageForm() {
 
   // Attachments: shown as a list with a remove button for each file.
   // Limits are checked here before anything is sent.
-  const MAX_FILES = 5;
-  const MAX_MB = 10;
+  const MAX_FILES = 3;
+  const MAX_MB = 5;
   const fileInput = document.getElementById('attachment');
   const fileError = document.getElementById('file-error');
   const fileList = document.getElementById('file-list');
