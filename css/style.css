@@ -464,7 +464,7 @@ textarea { resize: vertical; min-height: 110px; }
   color: #B9C6DA;
   padding: 56px 0 30px;
 }
-.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; margin-bottom: 40px; align-items: start; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1.2fr; gap: 40px; margin-bottom: 40px; align-items: start; }
 @media (max-width: 700px) { .footer-grid { grid-template-columns: 1fr; gap: 30px; } }
 .footer-brand img { height: 70px; width: auto; margin-bottom: 18px; }
 .site-footer h4 { color: var(--white); font-size: 0.95rem; margin-bottom: 1em; font-family: var(--font-body); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; }
