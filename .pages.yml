@@ -165,7 +165,7 @@ content:
                 type: string
               - name: description
                 label: Description
-                type: text
+                type: string
               - name: buttonText
                 label: Button Text
                 type: string
@@ -182,7 +182,7 @@ content:
                 type: string
               - name: description
                 label: Description
-                type: text
+                type: string
               - name: buttonText
                 label: Button Text
                 type: string
@@ -199,7 +199,7 @@ content:
                 type: string
               - name: description
                 label: Description
-                type: text
+                type: string
               - name: buttonText
                 label: Button Text
                 type: string
