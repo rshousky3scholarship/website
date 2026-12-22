@@ -8,6 +8,8 @@
 <link rel="icon" type="image/png" href="images/logos/favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="images/logos/icon-apple-touch.jpg">
 <link rel="stylesheet" href="css/style.css">
+<script src="js/global.js" defer></script>
+<script src="js/index.js" defer></script>
 </head>
 <body data-page="home">
 
@@ -19,16 +21,16 @@
   <section class="hero">
     <div class="hero-inner">
       <div class="hero-copy">
-        <span class="eyebrow">Our Purpose</span>
-        <h1>Empowering futures through education.</h1>
-        <p class="lead">Honoring Ronnie's legacy by supporting Catholic high school students who demonstrate faith, compassion, service, and resilience.</p>
+        <span class="eyebrow" id="indexHeroEyebrow"></span>
+        <h1 id="indexHeroTitle"></h1>
+        <p class="lead" id="indexHeroDescription"></p>
         <div class="hero-actions">
-          <a href="donate.html" class="btn btn-primary">Donate Today</a>
-          <a href="who-we-are.html" class="btn btn-outline">Ronnie's Story</a>
+          <a class="btn btn-primary" id="indexHeroButtonOne"></a>
+          <a class="btn btn-outline" id="indexHeroButtonTwo"></a>
         </div>
       </div>
       <div class="hero-art">
-        <img src="images/miscellaneous/rs=w_1280,h_1707.webp">
+        <img id="indexHeroImage">
       </div>
     </div>
   </section>
@@ -74,24 +76,24 @@
   <section class="section-light">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow">Get Involved</span>
-        <h2>Be Part of Ronnie's Legacy</h2>
+        <span class="eyebrow" id="indexQuickLinksEyebrow"></span>
+        <h2 id="indexQuickLinksTitle"></h2>
       </div>
       <div class="grid grid-3">
         <div class="card">
-          <h3>Nominate a Student</h3>
-          <p class="small">Download our nomination or essay form and submit by email.</p>
-          <a href="nominate.html" class="btn btn-outline">See the Forms</a>
+          <h3 id="indexQuickLinksOneTitle"></h3>
+          <p class="small" id="indexQuickLinksOneDescription"></p>
+          <a class="btn btn-outline" id="indexQuickLinksOneButton"></a>
         </div>
         <div class="card">
-          <h3>Support the Fund</h3>
-          <p class="small">Donate online or mail a check. Every gift directly funds a student's education!</p>
-          <a href="donate.html" class="btn btn-outline">Donate Now</a>
+          <h3 id="indexQuickLinksTwoTitle"></h3>
+          <p class="small" id="indexQuickLinksTwoDescription"></p>
+          <a class="btn btn-outline" id="indexQuickLinksTwoButton"></a>
         </div>
         <div class="card">
-          <h3>Join an Event</h3>
-          <p class="small">Come spend the day with us at one of our community fundraising events!</p>
-          <a href="events.html" class="btn btn-outline">See What's Coming Up</a>
+          <h3 id="indexQuickLinksThreeTitle"></h3>
+          <p class="small" id="indexQuickLinksThreeDescription"></p>
+          <a class="btn btn-outline"id="indexQuickLinksThreeButton"></a>
         </div>
       </div>
     </div>
@@ -112,15 +114,7 @@
           <div class="carousel" data-carousel role="region" aria-roledescription="carousel">
             <div class="carousel-frame">
               <div class="carousel-viewport">
-                <div class="carousel-track">
-                  <figure class="carousel-slide"><img src="images/showcase/2026/Screenshot 2026-12-16 162605.png"></figure>
-                  <figure class="carousel-slide"><img src="images/showcase/2026/Screenshot 2026-12-16 162624.png"></figure>
-                  <figure class="carousel-slide"><img src="images/showcase/2026/Screenshot 2026-12-16 162633.png"></figure>
-                  <figure class="carousel-slide"><img src="images/showcase/2026/Screenshot 2026-12-16 162645.png"></figure>
-                  <figure class="carousel-slide"><img src="images/showcase/2026/Screenshot 2026-12-16 162709.png"></figure>
-                  <figure class="carousel-slide"><img src="images/showcase/2026/Screenshot 2026-12-16 162718.png"></figure>
-                  <figure class="carousel-slide"><img src="images/showcase/2026/Screenshot 2026-12-14 144926.png"></figure>
-                </div>
+                <div class="carousel-track" id="indexImageCarousel"></div>
               </div>
               <button type="button" class="carousel-arrow carousel-prev" data-carousel-prev aria-label="Previous photo">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
@@ -142,13 +136,10 @@
         </div>
 
         <div class="spotlight-copy">
-          <span class="eyebrow">Spotlight</span>
-          <h2>Our 2026 Year!</h2>
-          <!-- Placeholder wording: edit freely. -->
-          <p>From the Gift of Life Phillies Game to our Cornhole Tournament, 2026 brought family and friends 
-            together in Ronnie's honor. Every event helps us support more students!</p>
-          <p>Take a look back at some of our favorite moments!</p>
-          <a href="gallery.html" class="btn btn-primary">View the Gallery</a>
+          <span class="eyebrow" id="indexSpotlightEyebrow"></span>
+          <h2 id="indexSpotlightTitle"></h2>
+          <p id="indexSpotlightDescription"></p>
+          <a class="btn btn-primary" id="indexSpotlightButton"></a>
         </div>
 
       </div>
@@ -158,11 +149,10 @@
   <!-- Call to Action -->
   <section class="section-dark">
     <div class="container text-center">
-      <span class="eyebrow">Support Our Cause</span>
-      <h2>Make a difference today.</h2>
-      <p style="max-width:56ch; margin:0 auto 1.6em;">Your generosity directly supports students who deserve the opportunity 
-        to pursue their Catholic education. Every donation, no matter the size, makes an impact and helps shape a brighter future!</p>
-      <a href="donate.html" class="btn btn-gold">Donate to Support</a>
+      <span class="eyebrow" id="indexCTAEyebrow"></span>
+      <h2 id="indexCTATitle"></h2>
+      <p style="max-width:56ch; margin:0 auto 1.6em;" id="indexCTADescription"></p>
+      <a class="btn btn-gold" id="indexCTAButton"></a>
     </div>
   </section>
 
@@ -170,7 +160,5 @@
 
 <footer class="site-footer" id="site-footer"></footer>
 
-<script src="js/main.js"></script>
-<!--script src="js/editor.js" defer></script-->
 </body>
 </html>
