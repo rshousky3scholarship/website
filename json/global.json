@@ -1,19 +1,19 @@
 {
-    "header": {
-        "logo": "images/logos/logo-horizontal.png"
-    },
-    "footer": {
-        "logo": "images/logos/logo-horizontal-white.png",
-        "text": "Honoring Ronnie's legacy of faith, compassion, service, and resilience by providing financial assistance to students pursuing a Catholic high school education.",
-        "email": "rshousky3scholarship@gmail.com",
-        "address": "4608 Salmon St<br>Philadelphia, PA 19137",
-        "externalLinks": [
-            {
-                "displayText": "Facebook",
-                "link": "https://www.facebook.com/profile.php?id=100090334813599"
-            }
-        ],
-        "copyright": "Ronald A. Shousky III Memorial Scholarship. All Rights Reserved.",
-        "shoutout": "Proudly supported by Stock's Bakery."
-    }
+  "header": {
+    "logo": "images/logos/logo-horizontal.png"
+  },
+  "footer": {
+    "logo": "images/logos/logo-horizontal-white.png",
+    "text": "Honoring Ronnie's legacy of faith, compassion, service, and resilience by providing financial assistance to students pursuing a Catholic high school education.",
+    "email": "rshousky3scholarship@gmail.com",
+    "address": "4608 Salmon St, Philadelphia, PA 19137",
+    "externalLinks": [
+      {
+        "displayText": "Facebook",
+        "link": "https://www.facebook.com/profile.php?id=100090334813599"
+      }
+    ],
+    "copyright": "Ronald A. Shousky III Memorial Scholarship. All Rights Reserved.",
+    "shoutout": "Proudly supported by Stock's Bakery."
+  }
 }
