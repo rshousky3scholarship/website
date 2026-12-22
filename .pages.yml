@@ -94,7 +94,7 @@ content:
         type: object
         fields:
           - name: title
-            label: title
+            label: Title
             type: string
           - name: description
             label: Description
