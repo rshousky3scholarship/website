@@ -3,8 +3,8 @@ async function loadContent() {
   const data = await response.json();
 
   /* Webpage */
-  document.getElementById("indexPageTitle").textContent = data.webpage.title;
-  document.getElementById("indexPageDescription").content = data.webpage.description;
+  document.title = data.webpage.title;
+  document.querySelector('meta[name="description"]').content = data.webpage.description;
 
   /* Hero Section */
   document.getElementById("indexHeroEyebrow").textContent = data.hero.eyebrow;
