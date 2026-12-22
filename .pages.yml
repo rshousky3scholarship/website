@@ -54,7 +54,7 @@ content:
               media: logos
           - name: text
             label: Text
-            type: string
+            type: text
           - name: email
             label: Email
             type: string
