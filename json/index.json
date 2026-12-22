@@ -42,12 +42,30 @@
         "buttonText": "View the Gallery",
         "buttonLink": "https://rshousky3scholarship.github.io/website/donate.html",
         "imageCarousel": [
-            "images/showcase/2026/Screenshot 2026-12-16 162605.png",
-            "images/showcase/2026/Screenshot 2026-12-16 162624.png",
-            "images/showcase/2026/Screenshot 2026-12-16 162633.png",
-            "images/showcase/2026/Screenshot 2026-12-16 162645.png",
-            "images/showcase/2026/Screenshot 2026-12-16 162709.png",
-            "images/showcase/2026/Screenshot 2026-12-16 162718.png"
+            {
+                "image": "images/showcase/2026/Screenshot 2026-12-16 162605.png",
+                "alt": ""
+            },
+            {    
+                "image": "images/showcase/2026/Screenshot 2026-12-16 162624.png",
+                "alt": ""
+            },
+            {    
+                "image": "images/showcase/2026/Screenshot 2026-12-16 162633.png",
+                "alt": ""
+            },
+            {    
+                "image": "images/showcase/2026/Screenshot 2026-12-16 162645.png",
+                "alt": ""
+            },
+            {    
+                "image": "images/showcase/2026/Screenshot 2026-12-16 162709.png",
+                "alt": ""
+            },
+            {    
+                "image": "images/showcase/2026/Screenshot 2026-12-16 162718.png",
+                "alt": ""
+            }
         ]
     },
     "callToAction": {
