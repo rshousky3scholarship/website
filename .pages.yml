@@ -90,7 +90,7 @@ content:
     fields:
       # Webpage
       - name: webpage
-        label: webpage
+        label: Webpage
         type: object
         fields:
           - name: title
