@@ -39,7 +39,7 @@ content:
         fields:
           - name: logo
             label: Logo
-            tpye: image
+            type: image
             options:
               media: logos
       # Footer
