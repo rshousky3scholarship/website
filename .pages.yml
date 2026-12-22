@@ -30,6 +30,7 @@ content:
     label: index
     type: file
     path: json/index.json
+    format: json
     fields:
 
       # Hero Section
