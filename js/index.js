@@ -158,11 +158,11 @@ async function loadContent() {
   initCarousels();
 
   /* Call to Action Section */
-  document.getElementById("indexCTAEyebrow").textContent = data.index.callToAction.eyebrow;
-  document.getElementById("indexCTATitle").textContent = data.index.callToAction.title;
-  document.getElementById("indexCTADescription").textContent = data.index.callToAction.description;
-  document.getElementById("indexCTAButton").textContent = data.index.callToAction.buttonText;
-  document.getElementById("indexCTAButton").href = data.index.callToAction.buttonLink;
+  document.getElementById("indexCTAEyebrow").textContent = data.callToAction.eyebrow;
+  document.getElementById("indexCTATitle").textContent = data.callToAction.title;
+  document.getElementById("indexCTADescription").textContent = data.callToAction.description;
+  document.getElementById("indexCTAButton").textContent = data.callToAction.buttonText;
+  document.getElementById("indexCTAButton").href = data.callToAction.buttonLink;
 }
 
 document.addEventListener("DOMContentLoaded", () => {
