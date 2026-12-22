@@ -47,7 +47,7 @@ content:
             type: string
           - name: description
             label: Description
-            type: string
+            type: text
           # Button One
           - name: buttonOne
             label: Button One
@@ -99,7 +99,7 @@ content:
                 type: string
               - name: description
                 label: Description
-                type: string
+                type: text
               - name: buttonText
                 label: Button Text
                 type: string
@@ -116,7 +116,7 @@ content:
                 type: string
               - name: description
                 label: Description
-                type: string
+                type: text
               - name: buttonText
                 label: Button Text
                 type: string
@@ -133,7 +133,7 @@ content:
                 type: string
               - name: description
                 label: Description
-                type: string
+                type: text
               - name: buttonText
                 label: Button Text
                 type: string
@@ -155,7 +155,7 @@ content:
             type: string
           - name: description
             label: Description
-            type: string
+            type: text
           # Button
           - name: buttonText
             label: Button Text
@@ -176,6 +176,9 @@ content:
                 type: image
                 options:
                   media: showcase
+              - name: alt
+                label: Alternate Text
+                type: string
       
       # Call to Action
       - name: callToAction
@@ -190,7 +193,7 @@ content:
             type: string
           - name: description
             label: Description
-            type: string
+            type: text
           - name: buttonText
             label: Button Text
             type: string
