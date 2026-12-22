@@ -88,6 +88,17 @@ content:
     path: json/index.json
     format: json
     fields:
+      # Webpage
+      - name: webpage
+        label: webpage
+        type: object
+        fields:
+          - name: title
+            label: title
+            type: string
+          - name: description
+            label: Description
+            type: string
       # Hero Section
       - name: hero
         label: Hero Section
@@ -154,7 +165,7 @@ content:
                 type: string
               - name: description
                 label: Description
-                type: text
+                type: string
               - name: buttonText
                 label: Button Text
                 type: string
@@ -171,7 +182,7 @@ content:
                 type: string
               - name: description
                 label: Description
-                type: text
+                type: string
               - name: buttonText
                 label: Button Text
                 type: string
@@ -188,7 +199,7 @@ content:
                 type: string
               - name: description
                 label: Description
-                type: text
+                type: string
               - name: buttonText
                 label: Button Text
                 type: string
@@ -210,7 +221,7 @@ content:
             type: string
           - name: description
             label: Description
-            type: text
+            type: string
           # Button
           - name: buttonText
             label: Button Text
