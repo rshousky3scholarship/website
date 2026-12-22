@@ -25,14 +25,69 @@ media:
     output: images/showcase
 
 content:
+  # Global
+  - name: global
+    label: Header & Footer
+    type: file
+    path: json/global.json
+    format: json
+    fields:
+      # Header
+      - name: header
+        label: Header
+        type: object
+        fields:
+          - name: logo
+            label: Logo
+            tpye: image
+            options:
+              media: logos
+      # Footer
+      - name: footer
+        label: Footer
+        type: object
+        fields:
+          - name: logo
+            label: Logo
+            type: image
+            options:
+              media: logos
+          - name: text
+            label: Text
+            type: string
+          - name: email
+            label: Email
+            type: string
+          - name: address
+            label: Street Address
+            type: string
+          - name: externalLinks
+            label: External Links
+            type: object
+            list:
+              min: 0
+              max: 4
+            fields:
+              - name: displayText
+                label: Display Text
+                type: string
+              - name: link
+                label: Link
+                type: string
+          - name: copyright
+            label: Copyright Statement
+            type: string
+          - name: shoutout
+            label: Shoutout
+            type: string
+          
   # Homepage
   - name: index
-    label: index
+    label: Homepage
     type: file
     path: json/index.json
     format: json
     fields:
-
       # Hero Section
       - name: hero
         label: Hero Section
