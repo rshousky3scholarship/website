@@ -42,14 +42,14 @@ async function loadContent() {
   document.getElementById("indexSpotlightButton").href = data.spotlight.buttonLink;
 
   /* Makes Image Carousel Images */
-  data.spotlight.imageCarousel.forEach(imageSource, altText => {
+  data.spotlight.imageCarousel.forEach(item => {
     const imageCarousel = document.getElementById("indexImageCarousel");
     const figure = document.createElement("figure");
     figure.className = "carousel-slide";
 
     const carouselImage = document.createElement("img");
-    carouselImage.src = imageSource;
-    carouselImage.alt - altText;
+    carouselImage.src = item.image;
+    carouselImage.alt - item.alt;
     
     figure.append(carouselImage);
     imageCarousel.append(figure);
