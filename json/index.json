@@ -9,7 +9,7 @@
     "description": "Honoring Ronnie's legacy by supporting Catholic high school students who demonstrate faith, compassion, service, and resilience.",
     "buttonOne": {
       "text": "Donate Today",
-      "link": "https://rshousky3scholarship.github.io/website/donate.html"
+      "link": "donate.html"
     },
     "buttonTwo": {
       "text": "Ronnie's Story",
