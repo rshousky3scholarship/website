@@ -9,11 +9,11 @@
     "description": "Honoring Ronnie's legacy by supporting Catholic high school students who demonstrate faith, compassion, service, and resilience.",
     "buttonOne": {
       "text": "Donate Today",
-      "link": "rshousky3scholarship.github.io/website/donate.html"
+      "link": "https://rshousky3scholarship.github.io/website/donate.html"
     },
     "buttonTwo": {
       "text": "Ronnie's Story",
-      "link": "rshousky3scholarship.github.io/website/who-we-are.html"
+      "link": "https://rshousky3scholarship.github.io/website/who-we-are.html"
     },
     "image": "images/miscellaneous/rs=w_1280,h_1707.webp"
   },
@@ -24,19 +24,19 @@
       "title": "Nominate a Student",
       "description": "Download our nomination or essay form and submit by email.",
       "buttonText": "See the Forms",
-      "buttonLink": "rshousky3scholarship.github.io/website/nominate.html"
+      "buttonLink": "https://rshousky3scholarship.github.io/website/nominate.html"
     },
     "linkTwo": {
       "title": "Support the Fund",
       "description": "Donate online or mail a check. Every gift directly funds a student's education!",
       "buttonText": "Donate Now",
-      "buttonLink": "rshousky3scholarship.github.io/website/donate.html"
+      "buttonLink": "https://rshousky3scholarship.github.io/website/donate.html"
     },
     "linkThree": {
       "title": "Join an Event",
       "description": "Come spend the day with us at one of our community fundraising events!",
       "buttonText": "See What's Coming Up",
-      "buttonLink": "rshousky3scholarship.github.io/website/events.html"
+      "buttonLink": "https://rshousky3scholarship.github.io/website/events.html"
     }
   },
   "spotlight": {
@@ -44,7 +44,7 @@
     "title": "Our 2026 Year!",
     "description": "From the Gift of Life Phillies Game to our Cornhole Tournament, 2026 brought family and friends together in Ronnie's honor. Every event helps us support more students!\n\nTake a look back at some of our favorite moments!",
     "buttonText": "View the Gallery",
-    "buttonLink": "rshousky3scholarship.github.io/website/gallery.html",
+    "buttonLink": "https://rshousky3scholarship.github.io/website/gallery.html",
     "imageCarousel": [
       {
         "image": "images/showcase/2026/Screenshot 2026-12-16 162605.png"
@@ -71,6 +71,6 @@
     "title": "Make a difference today.",
     "description": "Your generosity directly supports students who deserve the opportunity to pursue their Catholic education. Every donation, no matter the size, makes an impact and helps shape a brighter future!",
     "buttonText": "Donate to Support",
-    "buttonLink": "rshousky3scholarship.github.io/website/donate.html"
+    "buttonLink": "https://rshousky3scholarship.github.io/website/donate.html"
   }
 }
