@@ -4,21 +4,21 @@
    ============================================================ */
 
 const NAV_ITEMS = [
-  { href: 'who-we-are.html', label: 'Who We Are', key: 'who-we-are' },
-  { href: 'sponsors.html', label: 'Our Sponsors', key: 'sponsors' },
-/*  { href: 'recipients.html', label: 'Past Recipients', key: 'recipients' }, */
-  { href: 'events.html', label: 'Events', key: 'events' },
-  { href: 'gallery.html', label: 'Gallery', key: 'gallery' },
-  { href: 'nominate.html', label: 'Nominate', key: 'nominate' },
+  { href: "/who-we-are/", label: "Who We Are", key: "who-we-are" },
+  { href: "/sponsors/", label: "Our Sponsors", key: "sponsors" },
+/*  { href: "recipients.html", label: "Past Recipients", key: "recipients" }, */
+  { href: "/events/", label: "Events", key: "events" },
+  { href: "/gallery/", label: "Gallery", key: "gallery" },
+  { href: "/nominate/", label: "Nominate", key: "nominate" },
 ];
 
 function renderHeader(activeKey) {
-  const el = document.getElementById('site-header');
+  const el = document.getElementById("site-header");
   if (!el) return;
 
   const links = NAV_ITEMS.map(item =>
-    `<li><a href="${item.href}" class="${item.key === activeKey ? 'active' : ''}">${item.label}</a></li>`
-  ).join('');
+    `<li><a href="${item.href}" class="${item.key === activeKey ? "active" : ""}">${item.label}</a></li>`
+  ).join("");
 
   el.innerHTML = `
     <div class="nav-row">
@@ -30,40 +30,40 @@ function renderHeader(activeKey) {
       </button>
       <ul class="nav-links" id="nav-links">
         ${links}
-        <li><a href="donate.html" class="nav-cta ${activeKey === 'donate' ? 'active' : ''}">Donate</a></li>
+        <li><a href="/donate/" class="nav-cta ${activeKey === "donate" ? "active" : ""}">Donate</a></li>
       </ul>
     </div>
   `;
 
-  const toggle = document.getElementById('nav-toggle');
-  const navLinks = document.getElementById('nav-links');
-  toggle.addEventListener('click', () => {
-    const isOpen = navLinks.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', isOpen);
+  const toggle = document.getElementById("nav-toggle");
+  const navLinks = document.getElementById("nav-links");
+  toggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", isOpen);
   });
 }
 
 /* Footer "Explore" links. The page you are currently on is left out automatically
-   (matched by each page's data-page key). Edit this list to add or remove links. */
+   (matched by each page"s data-page key). Edit this list to add or remove links. */
 const FOOTER_LINKS = [
-  { href: 'who-we-are.html', label: 'Who We Are', key: 'who-we-are' },
-/*  { href: 'recipients.html', label: 'Past Recipients', key: 'recipients' }, */
-  { href: 'sponsors.html', label: 'Our Sponsors', key: 'sponsors' },  
-  { href: 'events.html', label: 'Events', key: 'events' },
-  { href: 'gallery.html', label: 'Gallery', key: 'gallery' },
-  { href: 'nominate.html', label: 'Nominate', key: 'nominate' },
-  { href: 'donate.html', label: 'Donate', key: 'donate' },
-  { href: 'faq.html', label: 'FAQ', key: 'faq' },
+  { href: "/who-we-are/", label: "Who We Are", key: "who-we-are" },
+/*  { href: "recipients.html", label: "Past Recipients", key: "recipients" }, */
+  { href: "/sponsors/", label: "Our Sponsors", key: "sponsors" },  
+  { href: "/events/", label: "Events", key: "events" },
+  { href: "/gallery/", label: "Gallery", key: "gallery" },
+  { href: "/nominate/", label: "Nominate", key: "nominate" },
+  { href: "/donate/", label: "Donate", key: "donate" },
+  { href: "/faq/", label: "FAQ", key: "faq" },
 ];
 
 function renderFooter(activeKey) {
-  const el = document.getElementById('site-footer');
+  const el = document.getElementById("site-footer");
   if (!el) return;
 
   const footerLinks = FOOTER_LINKS
     .filter(item => item.key !== activeKey)
     .map(item => `<li><a href="${item.href}">${item.label}</a></li>`)
-    .join('\n            ');
+    .join("\n            ");
 
   el.innerHTML = `
     <div class="container">
@@ -92,7 +92,7 @@ function renderFooter(activeKey) {
       </div>
     </div>
   `;
-  const yearEl = document.getElementById('year');
+  const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 }
 
@@ -103,7 +103,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 async function loadGlobalContent() {
-  const response = await fetch("json/global.json");
+  const response = await fetch("/json/global.json");
   const data = await response.json();
   
   document.getElementById("headerLogo").src = data.header.logo;
