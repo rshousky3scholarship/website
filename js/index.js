@@ -4,7 +4,7 @@ async function loadContent() {
 
   /* Webpage */
   document.title = data.webpage.title;
-  document.querySelector("meta[name="description"]").content = data.webpage.description;
+  document.querySelector("meta[name='description']").content = data.webpage.description;
 
   /* Hero Section */
   document.getElementById("indexHeroEyebrow").textContent = data.hero.eyebrow;
