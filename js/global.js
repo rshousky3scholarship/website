@@ -22,7 +22,7 @@ function renderHeader(activeKey) {
 
   el.innerHTML = `
     <div class="nav-row">
-      <a href="index.html" class="brand">
+      <a href="https://ronaldashousky3memorialscholarship.com" class="brand">
         <img alt="Ronald A. Shousky III Memorial Scholarship" id="headerLogo">
       </a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
