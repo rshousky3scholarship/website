@@ -103,7 +103,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 async function loadGlobalContent() {
-  const response = await fetch("/_data/global.json");
+  const response = await fetch("/json/global.json");
   const data = await response.json();
   
   document.getElementById("headerLogo").src = data.header.logo;
