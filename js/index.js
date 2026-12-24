@@ -1,5 +1,5 @@
 async function loadContent() {
-  const response = await fetch("/json/index.json");
+  const response = await fetch("/_data/index.json");
   const data = await response.json();
 
   /* Webpage */
