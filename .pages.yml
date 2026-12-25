@@ -348,11 +348,18 @@ content:
           - name: description
             label: Description
             type: text
-          - name: image
-            label: Image
-            type: image
-            options:
-              media: miscellaneous
+          - name: art
+            label: Art
+            type: object
+            fields:
+              - name: image
+                label: Image
+                type: image
+                options:
+                  media: miscellaneous
+              - name: alt
+                label: Alternate Text
+                type: string
       # Purpose
       - name: purpose
         label: Purpose Section
