@@ -13,28 +13,28 @@ permalink: /
 <link rel="apple-touch-icon" sizes="180x180" href="/images/logos/icon-apple-touch.jpg">
 <link rel="stylesheet" href="/css/style.css">
 <script src="/js/global.js" defer></script>
-<script src="/js/index.js" defer></script>
+<script src="/js/carousel.js" defer></script>
 </head>
 <body data-page="home">
 
 <header class="site-header" id="site-header"></header>
 
 <main>
-
+  {% assign index = site.data.index %}
   <!-- HERO -->
   <section class="hero">
     <div class="hero-inner">
       <div class="hero-copy">
-        <span class="eyebrow" id="indexHeroEyebrow"></span>
-        <h1 id="indexHeroTitle"></h1>
-        <p class="lead" id="indexHeroDescription"></p>
+        <span class="eyebrow">{{ index.hero.eyebrow | escape }}</span>
+        <h1>{{ index.hero.title | escape }}</h1>
+        <p class="lead">{{ index.hero.description | escape }}</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" id="indexHeroButtonOne"></a>
-          <a class="btn btn-outline" id="indexHeroButtonTwo"></a>
+          <a class="btn btn-primary" href="{{ index.hero.buttonOne.link | escape }}">{{ index.hero.buttonOne.text | escape }}</a>
+          <a class="btn btn-outline" href="{{ index.hero.buttonTwo.link | escape }}">{{ index.hero.buttonTwo.text | escape }}</a>
         </div>
       </div>
       <div class="hero-art">
-        <img id="indexHeroImage">
+        <img src="{{ index.hero.image | relative_url | escape }}">
       </div>
     </div>
   </section>
@@ -80,25 +80,17 @@ permalink: /
   <section class="section-light">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow" id="indexQuickLinksEyebrow"></span>
-        <h2 id="indexQuickLinksTitle"></h2>
+        <span class="eyebrow">{{ index.quickLinks.eyebrow | escape }}</span>
+        <h2>{{ index.quickLinks.title | escape }}</h2>
       </div>
       <div class="grid grid-3">
+        {% for link in index.quickLinks.links %}
         <div class="card">
-          <h3 id="indexQuickLinksOneTitle"></h3>
-          <p class="small" id="indexQuickLinksOneDescription"></p>
-          <a class="btn btn-outline" id="indexQuickLinksOneButton"></a>
+          <h3>{{ link.title | escape }}</h3>
+          <p class="small">{{ link.description | escape }}</p>
+          <a class="btn btn-outline" href="{{ link.buttonLink | relative_url | escape }}">{{ link.buttonText | escape }}</a>
         </div>
-        <div class="card">
-          <h3 id="indexQuickLinksTwoTitle"></h3>
-          <p class="small" id="indexQuickLinksTwoDescription"></p>
-          <a class="btn btn-outline" id="indexQuickLinksTwoButton"></a>
-        </div>
-        <div class="card">
-          <h3 id="indexQuickLinksThreeTitle"></h3>
-          <p class="small" id="indexQuickLinksThreeDescription"></p>
-          <a class="btn btn-outline"id="indexQuickLinksThreeButton"></a>
-        </div>
+        {% endfor %}
       </div>
     </div>
   </section>
@@ -118,7 +110,13 @@ permalink: /
           <div class="carousel" data-carousel role="region" aria-roledescription="carousel">
             <div class="carousel-frame">
               <div class="carousel-viewport">
-                <div class="carousel-track" id="indexImageCarousel"></div>
+                <div class="carousel-track">
+                {% for photo in index.spotlight.imageCarousel %}
+                <figure class="carousel-slide">
+                  <img src="{{ photo.image | relative_url | escape }}" alt="{{ photo.alt | default: '' | escape }}">
+                </figure>
+                {% endfor %}
+                </div>
               </div>
               <button type="button" class="carousel-arrow carousel-prev" data-carousel-prev aria-label="Previous photo">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
@@ -140,10 +138,10 @@ permalink: /
         </div>
 
         <div class="spotlight-copy">
-          <span class="eyebrow" id="indexSpotlightEyebrow"></span>
-          <h2 id="indexSpotlightTitle"></h2>
-          <p id="indexSpotlightDescription"></p>
-          <a class="btn btn-primary" id="indexSpotlightButton"></a>
+          <span class="eyebrow">{{ index.spotlight.eyebrow | escape }}</span>
+          <h2>{{ index.spotlight.title | escape }}</h2>
+          <p>{{ index.spotlight.description | escape }}</p>
+          <a class="btn btn-primary" href="{{ index.spotlight.buttonLink | relative_url | escape }}">{{ index.spotlight.buttonText | escape }}</a>
         </div>
 
       </div>
@@ -153,10 +151,10 @@ permalink: /
   <!-- Call to Action -->
   <section class="section-dark">
     <div class="container text-center">
-      <span class="eyebrow" id="indexCTAEyebrow"></span>
-      <h2 id="indexCTATitle"></h2>
-      <p style="max-width:56ch; margin:0 auto 1.6em;" id="indexCTADescription"></p>
-      <a class="btn btn-gold" id="indexCTAButton"></a>
+      <span class="eyebrow">{{ index.callToAction.eyebrow | escape }}</span>
+      <h2>{{ index.callToAction.title | escape }}</h2>
+      <p style="max-width:56ch; margin:0 auto 1.6em;">{{ index.callToAction.description | escape }}</p>
+      <a class="btn btn-gold" href="{{ index.callToAction.buttonLink | relative_url | escape }}">{{ index.callToAction.buttonText | escape }}</a>
     </div>
   </section>
 
