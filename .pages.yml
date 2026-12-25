@@ -246,6 +246,8 @@ content:
             list: 
               min: 3
               max: 7
+              collapsible:
+                summary: "Image #{index}"
             fields:
               - name: image
                 label: Image
