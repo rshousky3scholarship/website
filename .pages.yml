@@ -73,7 +73,7 @@ content:
               min: 0
               max: 4
               collapsible:
-                summary: "{displayText} #{index}"
+                summary: "{displayText}"
             fields:
               - name: displayText
                 label: Display Text
