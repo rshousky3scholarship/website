@@ -2,27 +2,27 @@ media:
   - name: gallery
     label: Gallery Images
     input: images/gallery
-    output: images/gallery
+    output: /images/gallery
 
   - name: logos
     label: Logo Images
     input: images/logos
-    output: images/logos
+    output: /images/logos
 
   - name: miscellaneous
     label: Miscellaneous Images
     input: images/miscellaneous
-    output: images/miscellaneous
+    output: /images/miscellaneous
 
   - name: pillars
     label: Pillar Images
     input: images/pillars
-    output: images/pillars
+    output: /images/pillars
 
   - name: showcase
     label: Showcase Images
     input: images/showcase
-    output: images/showcase
+    output: /images/showcase
 
 content:
   # Global
