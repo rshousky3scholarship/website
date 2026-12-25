@@ -19,21 +19,21 @@ permalink: /testing/
 <header class="site-header" id="site-header"></header>
 
 <main>
-  {% assign home = site.data.index %}
+  {% assign index = site.data.index %}
   <!-- HERO -->
   <section class="hero">
     <div class="hero-inner">
       <div class="hero-copy">
-        <span class="eyebrow">{{ home.hero.eyebrow | escape }}</span>
-        <h1>{{ home.hero.title | escape }}</h1>
-        <p class="lead">{{ home.hero.description | escape }}</p>
+        <span class="eyebrow">{{ index.hero.eyebrow | escape }}</span>
+        <h1>{{ index.hero.title | escape }}</h1>
+        <p class="lead">{{ index.hero.description | escape }}</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="{{ home.hero.buttonOne.link | escape }}">{{ home.hero.buttonOne.text | escape }}</a>
-          <a class="btn btn-outline" href="{{ home.hero.buttonTwo.link | escape }}">{{ home.hero.buttonTwo.text | escape }}</a>
+          <a class="btn btn-primary" href="{{ index.hero.buttonOne.link | escape }}">{{ index.hero.buttonOne.text | escape }}</a>
+          <a class="btn btn-outline" href="{{ index.hero.buttonTwo.link | escape }}">{{ index.hero.buttonTwo.text | escape }}</a>
         </div>
       </div>
       <div class="hero-art">
-        <img src="{{ home.hero.image | escape }}">
+        <img src="{{ index.hero.image | escape }}">
       </div>
     </div>
   </section>
