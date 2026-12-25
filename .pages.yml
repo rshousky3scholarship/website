@@ -163,7 +163,7 @@ content:
               min: 3
               max: 3
             collapsible:
-              summary: "{Link} (#{index})"
+              summary: "Link #{index}"
             fields:  
               - name: title
                 label: Title
