@@ -27,7 +27,7 @@ media:
 content:
   # Global
   - name: global
-    label: Header & Footer
+    label: Global
     type: file
     path: json/global.json
     format: json
