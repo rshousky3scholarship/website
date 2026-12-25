@@ -83,7 +83,7 @@ permalink: /testing/
         <h2>{{ index.quickLinks.title | escape }}</h2>
       </div>
       <div class="grid grid-3">
-        {% assign linkKeys = "index.quickLinks.linkOne,index.quickLinks.linkTwo,index.quickLinks.linkThree" | split: "," %}
+        {% assign linkKeys = index.quickLinks.linkOne | concat: index.quickLinks.linkTwo | concat: index.quickLinks.linkThree %}
         {% for link in linkKeys %}
         <div class="card">
           <h3>{{ link.title | escape }}</h3>
