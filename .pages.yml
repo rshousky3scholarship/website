@@ -98,12 +98,18 @@ content:
           - name: description
             label: Description
             type: string
-          - name: image
-            label: Image
-            type: image
-            options:
-              media: pillars
-          
+          - name: art
+            label: Art
+            type: object
+            fields:
+              - name: image
+                label: Image
+                type: image
+                options:
+                  media: pillars
+              - name: alt
+                label: Alternate Text
+                type: string
   # Homepage
   - name: index
     label: Homepage
