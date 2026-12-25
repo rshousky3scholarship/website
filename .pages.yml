@@ -313,7 +313,7 @@ content:
             type: string
           - name: description
             label: Description
-            type: string
+            type: text
           - name: image
             label: Image
             type: image
