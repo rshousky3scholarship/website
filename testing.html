@@ -82,7 +82,27 @@ permalink: /testing/
         <span class="eyebrow">{{ index.quickLinks.eyebrow | escape }}</span>
         <h2>{{ index.quickLinks.title | escape }}</h2>
       </div>
+
+{% assign linkKeys = "linkOne,linkTwo,linkThree" | split: "," %}
       <div class="grid grid-3">
+  {% for key in linkKeys %}
+    {% assign link = index.quickLinks[key] %}
+
+    <div class="card">
+      <h3>{{ link.title | escape }}</h3>
+
+      <p class="small">{{ link.description | escape }}</p>
+
+      <a class="btn btn-outline"
+         href="{{ link.buttonLink | relative_url | escape }}">
+        {{ link.buttonText | escape }}
+      </a>
+    </div>
+  {% endfor %}
+</div>
+
+      
+      <!--div class="grid grid-3">
         {% assign linkKeys = index.quickLinks.linkOne | concat: index.quickLinks.linkTwo | concat: index.quickLinks.linkThree %}
         {% for link in linkKeys %}
         <div class="card">
@@ -91,7 +111,9 @@ permalink: /testing/
           <a class="btn btn-outline" href="{{ link.buttonLink | relative_url | escape }}">{{ link.buttonText | escape }}</a>
         </div>
         {% endfor %}
-      </div>
+    </div-->
+
+      
     </div>
   </section>
 
