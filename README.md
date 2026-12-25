@@ -31,7 +31,3 @@ js/global.js    Shared header + footer, injected into every page from one
 ## Shared Nav & Footer
 Edit `js/main.js` once — `NAV_ITEMS` for links, `renderFooter()` for the
 footer content. Every page picks it up automatically.
-
-## Deploying
-Any static host works: GitHub Pages, Netlify, Vercel, or just upload the
-whole folder via FTP to your current GoDaddy hosting.
