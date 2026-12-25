@@ -1,0 +1,50 @@
+{
+    "webpage": {
+        "title": "Who We Are | Ronald A. Shousky III Memorial Scholarship",
+        "description": "The story behind Find Your Hill, Ronnie's life, and the mission of the Ronald A. Shousky III Memorial Scholarship."
+    },
+    "hero": {
+        "eyebrow": "Who We Are",
+        "title": "Carrying on Ronnie's legacy.",
+        "description": "Helping students pursue a Catholic high school education, in honor of Ronald A. Shousky III."
+    },
+    "history": {
+        "eyebrow": "Our History",
+        "title": "Founded in 2024",
+        "description": "Founded in 2024 following the loss of Ronnie, the Ronald Albert Shousky III Memorial Scholarship continues the positivity, love, encouragement, and kindness Ronnie shared towards others. Ronnie had a positive impact he had on everyone he met, and this scholarship proudly carries his legacy forward.",
+        "timeline": [
+            {
+                "time": "2024",
+                "title": "The scholarship is founded",
+                "description": "Ronnie's family established the fund in Ronnie's memory, setting out to help students pursuing a Catholic high school education."
+            },
+            {
+                "time": "2024 - Today",
+                "title": "Community support grows",
+                "description": "Sponsors like Stock's Bakery, along with family, friends, and loved ones, help expand the fund's reach every year."
+            },
+            {
+                "time": "Ongoing",
+                "title": "Students carry the legacy forward",
+                "description": "Each scholarship awarded is a continuation of Ronnie's legacy of faith, compassion, service, and resilience."
+            }
+        ]
+    },
+    "bio": {
+        "title": "Ronnie's Story",
+        "description": "The Ronald A. Shousky III Memorial Scholarship was established to honor Ronnie's life and the lasting impact he had on everyone around him. Ronnie believed in showing up for others, doing good quietly, and facing life's challenges with determination, humility, and heart. 'Find Your Hill' represents the challenges each person must face and overcome. Ronnie didn't see obstacles as roadblocks, but rather opportunities to grow stronger. This scholarship supports students who are willing to do the work, persevere through adversity, and rise to the challenge, just as Ronnie did. Through this scholarship, his values live on, not just in memory, but in action.",
+        "image": "/images/miscellaneous/ronnie-portrait.JPEG"
+    },
+    "purpose": {
+        "eyebrow": "Our Purpose",
+        "title": "Who This Scholarship Supports",
+        "description": "The Ronald A. Shousky III Memorial Scholarship provides financial assistance to students pursuing a Catholic high school education. We support students who:"
+    },
+    "mission": {
+        "eyebrow": "Our Mission",
+        "title": "Dedicated to providing financial assistance to students pursuing a Catholic high school education.",
+        "description": "Honoring Ronnie's legacy, this scholarship supports students who demonstrate faith in their actions, a strong commitment to their community, lead with compassion, and show resilience when faced with obstacles.",
+        "buttonText": "Nominate a Student",
+        "buttonLink": "/nominate/"
+    }
+}
