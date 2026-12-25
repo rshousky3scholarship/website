@@ -95,7 +95,7 @@ content:
           min: 4
           max: 4
           collapsible:
-            summary: "Pillar #{index}"
+            summary: "{title}"
         fields:
           - name: title
             label: Title
@@ -203,7 +203,7 @@ content:
               min: 3
               max: 3
               collapsible:
-                summary: "Link #{index}"
+                summary: "{title}"
             fields:  
               - name: title
                 label: Title
@@ -331,7 +331,7 @@ content:
               min: 3
               max: 5
               collapsible:
-                summary: "Timepoint #{index}"
+                summary: "{time}"
             fields:
               - name: time
                 label: Time
