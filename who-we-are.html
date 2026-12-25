@@ -60,7 +60,7 @@ permalink: /who-we-are/
           <p>{{ whoWeAre.bio.description | escape }}</p>
         </div>
         <div class="hero-art">
-          <img src="{{ whoWeAre.bio.image | relative_url | escape }}">
+          <img src="{{ whoWeAre.bio.art.image | relative_url | escape }}" alt="{{ whoWeAre.bio.art.alt | relative_url | escape }}">
         </div>
       </div>
     </div>
