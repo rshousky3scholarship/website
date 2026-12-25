@@ -110,7 +110,12 @@ permalink: /testing/
           <div class="carousel" data-carousel role="region" aria-roledescription="carousel">
             <div class="carousel-frame">
               <div class="carousel-viewport">
-                <div class="carousel-track" id="indexImageCarousel"></div>
+                <div class="carousel-track"></div>
+                {% for photo in index.spotlight.imageCarousel %}
+                <figure class="carousel-slide">
+                  <img src="{{ photo.image | relative_url | escape }}" alt="{{ photo.alt | escape }}">
+                </figure>
+                {% endfor %}
               </div>
               <button type="button" class="carousel-arrow carousel-prev" data-carousel-prev aria-label="Previous photo">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
