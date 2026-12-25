@@ -16,4 +16,26 @@
     "copyright": "Ronald A. Shousky III Memorial Scholarship. All Rights Reserved.",
     "shoutout": "Proudly supported by Stock's Bakery."
   }
+  "pillars": [
+    {
+      "title": "Faith",
+      "description": "Live their Catholic faith through their everyday actions.",
+      "image": "/images/pillars/pexels-dolina-modlitwy-3475854-10306340.jpg"
+    },
+    {
+      "title": "Compassion",
+      "description": "Embody kindness and lead with compassion and integrity.",
+      "image": "/images/pillars/pexels-kindelmedia-7977895.jpg"
+    },
+    {
+      "title": "Service",
+      "description": "Demonstrate a strong commitment to their peers and community.",
+      "image": "/images/pillars/pexels-rdne-6646987.jpg"
+    },
+    {
+      "title": "Resilience",
+      "description": "Face challenges with determination and rise to meet them.",
+      "image": "/images/pillars/pexels-ian-panelo-14111878.jpg"
+    },
+  ]
 }
