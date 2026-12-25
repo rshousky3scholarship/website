@@ -83,6 +83,13 @@ permalink: /testing/
         <h2>{{ index.quickLinks.title | escape }}</h2>
       </div>
       <div class="grid grid-3">
+        <pre>
+Quick Links: {{ site.data.index.quickLinks | jsonify | escape }}
+
+Links array: {{ site.data.index.quickLinks.links | jsonify | escape }}
+
+Array size: {{ site.data.index.quickLinks.links | size }}
+</pre>
         {% for link in site.data.index.quickLinks.links %}
         <div class="card">
           <h3>{{ link.title | escape }}</h3>
