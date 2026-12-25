@@ -24,6 +24,11 @@ media:
     input: images/showcase
     output: /images/showcase
 
+  - name: ronnie
+    label: Ronnie Images
+    input: images/ronnie
+    output: /images/ronnie
+
 content:
   # Global
   - name: global
@@ -356,7 +361,7 @@ content:
                 label: Image
                 type: image
                 options:
-                  media: miscellaneous
+                  media: ronnie
               - name: alt
                 label: Alternate Text
                 type: string
