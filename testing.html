@@ -85,10 +85,11 @@ permalink: /testing/
       <div class="grid grid-3">
         {% assign linkKeys = "linkOne,linkTwo,linkThree" | split: "," %}
         {% for link in linkKeys %}
+        {% assign key = home.quickLinks[link] %}
         <div class="card">
-          <h3>{{ link.title | escape }}</h3>
-          <p class="small">{{ link.description | escape }}</p>
-          <a class="btn btn-outline" href="{{ link.buttonLink | relative_url | escape }}">{{ link.buttonText | escape }}</a>
+          <h3>{{ key.title | escape }}</h3>
+          <p class="small">{{ key.description | escape }}</p>
+          <a class="btn btn-outline" href="{{ key.buttonLink | relative_url | escape }}">{{ key.buttonText | escape }}</a>
         </div>
         {% endfor %}
       </div>
