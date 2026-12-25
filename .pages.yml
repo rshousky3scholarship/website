@@ -82,6 +82,27 @@ content:
           - name: shoutout
             label: Shoutout
             type: string
+      # Pillars
+      - name: pillars
+        label: Pillars
+        type: object
+        list:
+          min: 4
+          max: 4
+          collapsible:
+            summary: "Pillar #{index}"
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: string
+          - name: image
+            label: Image
+            type: image
+            options:
+              media: pillars
           
   # Homepage
   - name: index
