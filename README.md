@@ -28,7 +28,7 @@ js/global.js    Shared header + footer, injected into every page from one
   `style.css` — no local font files needed, just an internet connection
   when the page loads.
 
-## To edit shared nav/footer
+## Shared Nav & Footer
 Edit `js/main.js` once — `NAV_ITEMS` for links, `renderFooter()` for the
 footer content. Every page picks it up automatically.
 
