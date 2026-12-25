@@ -84,7 +84,7 @@ permalink: /testing/
       </div>
       <div class="grid grid-3">
         {% assign linkKeys = "linkOne,linkTwo,linkThree" | split: "," %}
-        {% for key in linkKeys %}
+        {% for link in linkKeys %}
         <div class="card">
           <h3>{{ link.title | escape }}</h3>
           <p class="small">{{ link.description | escape }}</p>
@@ -113,7 +113,7 @@ permalink: /testing/
                 <div class="carousel-track"></div>
                 {% for photo in index.spotlight.imageCarousel %}
                 <figure class="carousel-slide">
-                  <img src="{{ photo.image | relative_url | escape }}" alt="{{ photo.alt | escape }}">
+                  <img src="{{ photo.image | relative_url | escape }}" alt="{{ photo.alt | default: '' | escape }}">
                 </figure>
                 {% endfor %}
               </div>
