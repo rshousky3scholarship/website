@@ -96,6 +96,7 @@ function initCarousels() {
     render();
     restart();
   });
+}
 
 document.addEventListener("DOMContentLoaded", () => {
   initCarousels();
