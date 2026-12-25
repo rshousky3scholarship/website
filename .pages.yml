@@ -85,7 +85,7 @@ content:
   - name: index
     label: Homepage
     type: file
-    path: json/index.json
+    path: _data/index.json
     format: json
     fields:
       # Webpage
