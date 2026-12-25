@@ -77,7 +77,7 @@ permalink: /who-we-are/
       <div class="grid grid-4">
       {% for pillar in site.data.global.pillars %}
         <div class="card">
-          <img src="{{ pillar.image | relative_url | escape }}" style="display:block; width: 100%; border-radius: 10px; margin: auto auto 20px;">
+          <img src="{{ pillar.art.image | relative_url | escape }}" alt="{{ pillar.art.alt | relative_url | escape }}" style="display:block; width: 100%; border-radius: 10px; margin: auto auto 20px;">
           <h3>{{ pillar.title | escape }}</h3>
           <p class="small">{{ pillar.description | escape }}</p>
         </div>
