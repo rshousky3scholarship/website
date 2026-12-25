@@ -247,7 +247,7 @@ content:
               min: 3
               max: 7
               collapsible:
-                summary: "Image #{index}"
+                summary: "Slide #{index}"
             fields:
               - name: image
                 label: Image
