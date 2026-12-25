@@ -20,24 +20,26 @@
   "quickLinks": {
     "eyebrow": "Get Involved",
     "title": "Be Part of Ronnie's Legacy",
-    "linkOne": {
-      "title": "Nominate a Student",
-      "description": "Download our nomination or essay form and submit by email.",
-      "buttonText": "See the Forms",
-      "buttonLink": "/nominate/"
-    },
-    "linkTwo": {
-      "title": "Support the Fund",
-      "description": "Donate online or mail a check. Every gift directly funds a student's education!",
-      "buttonText": "Donate Now",
-      "buttonLink": "/donate/"
-    },
-    "linkThree": {
-      "title": "Join an Event",
-      "description": "Come spend the day with us at one of our community fundraising events!",
-      "buttonText": "See What's Coming Up",
-      "buttonLink": "/events/"
-    }
+    "links": [
+      {
+        "title": "Nominate a Student",
+        "description": "Download our nomination or essay form and submit by email.",
+        "buttonText": "See the Forms",
+        "buttonLink": "/nominate/"
+      },
+      {
+        "title": "Support the Fund",
+        "description": "Donate online or mail a check. Every gift directly funds a student's education!",
+        "buttonText": "Donate Now",
+        "buttonLink": "/donate/"
+      },
+      {
+        "title": "Join an Event",
+        "description": "Come spend the day with us at one of our community fundraising events!",
+        "buttonText": "See What's Coming Up",
+        "buttonLink": "/events/"
+      }
+    ]
   },
   "spotlight": {
     "eyebrow": "Spotlight",
