@@ -382,6 +382,33 @@ section { padding: 72px 0; }
     }
 }
 
+#students-grid {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+#students-grid .recipient-card {
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+#students-grid .recipient-card img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 880px) {
+    #students-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
 /* ---------- Sponsors ---------- */
 .sponsor-tier, .no-apps-tier { margin-bottom: 0; }
 .sponsor-top, .no-apps-top {
