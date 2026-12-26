@@ -367,6 +367,21 @@ section { padding: 72px 0; }
   background: var(--white);
 }
 
+#students-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+#students-grid .recipient-card {
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+@media (max-width: 880px) {
+    #students-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
 /* ---------- Sponsors ---------- */
 .sponsor-tier, .no-apps-tier { margin-bottom: 0; }
 .sponsor-top, .no-apps-top {
