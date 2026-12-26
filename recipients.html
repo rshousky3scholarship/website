@@ -16,29 +16,15 @@ permalink: /recipients/
 <script src="/js/global.js" defer></script>
 <script>
 function fitSchoolNames() {
-    document.querySelectorAll(".recipient-school").forEach(label => {
-        const maxSize = 0.85 * parseFloat(
-            getComputedStyle(document.documentElement).fontSize
-        );
-        const minSize = 9;
-
-        label.style.fontSize = `${maxSize}px`;
-
-        let size = maxSize;
-
-        while (label.scrollWidth > label.clientWidth && size > minSize) {
-            size = Math.max(minSize, size - 0.25);
-            label.style.whiteSpace = "nowrap";
-            label.style.fontSize = `${size}px`;
-        }
-
-        // Keep very long names readable on narrow screens.
-        label.style.whiteSpace =
-            label.scrollWidth > label.clientWidth ? "normal" : "nowrap";
-    });
+  document.querySelectorAll(".recipient-school").forEach(el => {
+    el.style.fontSize = "";  // reset to the CSS size
+    if (el.scrollWidth <= el.clientWidth) return;
+    const size = parseFloat(getComputedStyle(el).fontSize);
+    el.style.fontSize = (size * el.clientWidth / el.scrollWidth * 0.98) + "px";
+  });
 }
-
 document.addEventListener("DOMContentLoaded", fitSchoolNames);
+window.addEventListener("load", fitSchoolNames);
 window.addEventListener("resize", fitSchoolNames);
 document.fonts.ready.then(fitSchoolNames);
 </script>
@@ -61,12 +47,11 @@ document.fonts.ready.then(fitSchoolNames);
     <div class="container">
       {% for item in recipients.recipients %}
       <span class="eyebrow">{{ item.year | escape }} Recipients</span>
-      <div class="grid grid-3" id="students-grid" style="margin-bottom: 48px; width: 100%; max-width: 100%">
+      <div class="grid grid-3 recipients-grid" style="margin-bottom: 48px;">
       {% for student in item.students %}
         <div class="recipient-card">
           <img src="{{ student.image | default: '/images/recipients/38910a2a8d615cf8ca485212e8f1e592.jpg' | relative_url | escape }}" 
-            alt="Image of {{ student.studentName | escape }}"
-            style="display:block; width: 100%; border-radius: 10px; margin: auto auto 20px;">
+            alt="Image of {{ student.studentName | escape }}">
           <span class="recipient-school">{{ student.schoolName | escape }}</span>
           <h3>{{ student.studentName | escape }}</h3>
           <p class="small">{{ student.description | escape }}</p>
