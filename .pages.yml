@@ -358,7 +358,7 @@ content:
   - name: recipients
     label: Recipients
     type: file
-    path: _data/recipients/json
+    path: _data/recipients.json
     format: json
     fields:
       # Webpage
