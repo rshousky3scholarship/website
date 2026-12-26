@@ -19,7 +19,7 @@ permalink: /recipients/
     const boxes = document.getElementById("students-grid");
 
     boxes.forEach(box => {
-      const text = box.querySelector(".recipient-school");
+      const text = box.querySelectorAll(".recipient-school");
       if (!text) return;
 
       // 1. Set a baseline font size to measure accurately
@@ -62,7 +62,7 @@ permalink: /recipients/
     <div class="container">
       {% for item in recipients.recipients %}
       <span class="eyebrow">{{ item.year | escape }} Recipients</span>
-      <div class="grid grid-3" id="students-grid" style="margin-bottom: 48px; overflow: hidden;">
+      <div class="grid grid-3" id="students-grid" style="margin-bottom: 48px;">
       {% for student in item.students %}
         <div class="recipient-card">
           <img src="{{ student.image | default: '/images/recipients/38910a2a8d615cf8ca485212e8f1e592.jpg' | relative_url | escape }}" 
