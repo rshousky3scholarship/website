@@ -14,6 +14,35 @@ permalink: /recipients/
 <link rel="apple-touch-icon" sizes="180x180" href="/images/logos/icon-apple-touch.jpg">
 <link rel="stylesheet" href="/css/style.css">
 <script src="/js/global.js" defer></script>
+<script>
+  function fitAllTexts() {
+    const boxes = document.getElementsByClassName("grid grid-3");
+
+    boxes.forEach(box => {
+      const text = box.querySelector(".recipient-school");
+      if (!text) return;
+
+      // 1. Set a baseline font size to measure accurately
+      const baseSize = 100;
+      text.style.fontSize = baseSize + 'px';
+
+      // 2. Compare the container's width to the text's natural width
+      const boxWidth = box.clientWidth;
+      const textWidth = text.scrollWidth;
+
+      if (textWidth > 0 && boxWidth > 0) {
+        // 3. Calculate the exact ratio and apply the new font size
+        const newSize = (boxWidth / textWidth) * baseSize;
+        text.style.fontSize = newSize + 'px';
+      }
+    });
+  }
+  // Run immediately when the page loads
+  window.addEventListener('DOMContentLoaded', fitAllTexts);
+  // Automatically re-run whenever any container changes size
+  const observer = new ResizeObserver(() => fitAllTexts());
+  document.querySelectorAll('.fit-box').forEach(box => observer.observe(box));
+</script>
 </head>
 <body data-page="recipients">
 
@@ -39,7 +68,7 @@ permalink: /recipients/
           <img src="{{ student.image | default: '/images/recipients/38910a2a8d615cf8ca485212e8f1e592.jpg' | relative_url | escape }}" 
             alt="Image of {{ student.studentName | escape }}"
             style="display:block; width: 100%; border-radius: 10px; margin: auto auto 20px;">
-          <span class="recipient-year">{{ student.schoolName | escape }}</span>
+          <span class="recipient-school">{{ student.schoolName | escape }}</span>
           <h3>{{ student.studentName | escape }}</h3>
           <p class="small">{{ student.description | escape }}</p>
         </div>
