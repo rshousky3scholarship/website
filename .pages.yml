@@ -24,17 +24,12 @@ media:
     input: images/showcase
     output: /images/showcase
 
-  - name: ronnie
-    label: Ronnie Images
-    input: images/ronnie
-    output: /images/ronnie
-
 content:
   # Global
   - name: global
     label: Global
     type: file
-    path: _data/global.json
+    path: json/global.json
     format: json
     fields:
       # Header
@@ -73,7 +68,7 @@ content:
               min: 0
               max: 4
               collapsible:
-                summary: "{displayText}"
+                summary: "Link #{index}"
             fields:
               - name: displayText
                 label: Display Text
@@ -87,34 +82,7 @@ content:
           - name: shoutout
             label: Shoutout
             type: string
-      # Pillars
-      - name: pillars
-        label: Pillars
-        type: object
-        list:
-          min: 4
-          max: 4
-          collapsible:
-            summary: "{title}"
-        fields:
-          - name: title
-            label: Title
-            type: string
-          - name: description
-            label: Description
-            type: string
-          - name: art
-            label: Art
-            type: object
-            fields:
-              - name: image
-                label: Image
-                type: image
-                options:
-                  media: pillars
-              - name: alt
-                label: Alternate Text
-                type: string
+          
   # Homepage
   - name: index
     label: Homepage
@@ -171,18 +139,11 @@ content:
                 label: Link
                 type: string
           # Art
-          - name: art
-            label: Art
-            type: object
-            fields:
-              - name: image
-                label: Image
-                type: image
-                options:
-                  media: miscellaneous
-              - name: alt
-                label: Alternate Text
-                type: string
+          - name: image
+            label: Image
+            type: image
+            options:
+              media: miscellaneous
       # Quick Links Section
       - name: quickLinks
         label: Quick Links Section
@@ -203,7 +164,7 @@ content:
               min: 3
               max: 3
               collapsible:
-                summary: "{title}"
+                summary: "Link #{index}"
             fields:  
               - name: title
                 label: Title
@@ -246,8 +207,6 @@ content:
             list: 
               min: 3
               max: 7
-              collapsible:
-                summary: "Slide #{index}"
             fields:
               - name: image
                 label: Image
@@ -333,7 +292,7 @@ content:
               min: 3
               max: 5
               collapsible:
-                summary: "{time}"
+                summary: "Timepoint #{index}"
             fields:
               - name: time
                 label: Time
@@ -354,19 +313,12 @@ content:
             type: string
           - name: description
             label: Description
-            type: text
-          - name: art
-            label: Art
-            type: object
-            fields:
-              - name: image
-                label: Image
-                type: image
-                options:
-                  media: ronnie
-              - name: alt
-                label: Alternate Text
-                type: string
+            type: string
+          - name: image
+            label: Image
+            type: image
+            options:
+              media: miscellaneous
       # Purpose
       - name: purpose
         label: Purpose Section
@@ -395,6 +347,88 @@ content:
           - name: description
             label: Description
             type: text
+          - name: buttonText
+            label: Button Text
+            type: string
+          - name: buttonLink
+            label: Button Link
+            type: string
+
+  # Recipients
+  - name: recipients
+    label: Recipients
+    type: file
+    path: _data/recipients/json
+    format: json
+    fields:
+      # Webpage
+      - name: webpage
+        label: Webpage
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: string
+      # Hero
+      - name: hero
+        label: Hero Section
+        type: object
+        fields:
+          - name: eyebrow
+            label: Eyebrow
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+      # Students
+      - name: recipients
+        label: Recipients Section
+        type: object
+        list:
+          min: 1
+          collapsible:
+            summary: "{year}"
+        fields:
+          - name: year
+            label: Year
+            type: string
+          - name: students
+            label: Students
+            type: object
+            list:
+              min: 1
+              collapsible:
+                summary: "{studentName}"
+            fields:
+              - name: studentName
+                label: Student Name
+                type: string
+              - name: schoolName
+                label: School Name
+                type: string
+              - name: description
+                label: Description
+                type: string
+              - name: image
+                label: Image
+                type: image
+      # Call to Action
+      - name: callToAction
+        label: Call to Action Section
+        type: object
+        fields:
+          - name: eyebrow
+            label: Eyebrow
+            type: string
+          - name: title
+            label: Title
+            type: string
           - name: buttonText
             label: Button Text
             type: string
