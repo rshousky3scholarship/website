@@ -1,6 +1,29 @@
 {
-    "webpage": {},
-    "hero": {},
-    "students": [],
-    "callToAction": {}
+  "webpage": {
+    "title": "Recipients | Ronald A. Shousky III Memorial Scholarship",
+    "description": "Meet the students who have received the Ronald A. Shousky III Memorial Scholarship."
+  },
+  "hero": {
+    "eyebrow": "Recipients",
+    "title": "Students carrying Ronnie's legacy forward.",
+    "description": "Each scholarship awarded is a continuation of Ronnie's story, now living on in the students it supports."
+  },
+  "recipients": [
+    {
+      "year": "2024",
+      "students": [
+        {
+          "studentName": "FirstName LastName",
+          "schoolName": "Our Lady",
+          "description": "blah blah blah"
+        }
+      ]
+    }
+  ],
+  "callToAction": {
+    "eyebrow": "Know a Student Who Fits?",
+    "title": "Nominate them for next year's scholarship!",
+    "buttonText": "See the Nomination Form",
+    "buttonLink": "/nominate/"
+  }
 }
