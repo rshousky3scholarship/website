@@ -10,12 +10,103 @@
   },
   "recipients": [
     {
-      "year": "2024",
+      "year": "2026",
       "students": [
         {
-          "studentName": "FirstName LastName",
-          "schoolName": "Our Lady",
-          "description": "blah blah blah"
+          "studentName": "Andrew Foster",
+          "schoolName": "St. Katherine of Siena Catholic School"
+        },
+        {
+          "studentName": "Kevin Mangold",
+          "schoolName": "St. Katherine of Siena Catholic School"
+        },
+        {
+          "studentName": "Miguel Morales",
+          "schoolName": "St. Katherine of Siena Catholic School"
+        },
+        {
+          "studentName": "Brooke Mulvenna",
+          "schoolName": "St. Katherine of Siena Catholic School"
+        },
+        {
+          "studentName": "Nolan Minch",
+          "description": "Nolan will be attending Father Judge High School for Boys!"
+        },
+        {
+          "studentName": "Taylor Dipasquale",
+          "description": "Taylor will be attending St. Hubert's High School for Girls!"
+        },
+        {
+          "studentName": "Aaliyah Galarza",
+          "schoolName": "St. Dominic's Catholic School"
+        },
+        {
+          "studentName": "Adrianna Diaz",
+          "schoolName": "St. Dominic's Catholic School"
+        },
+        {
+          "studentName": "Luis Restituyo",
+          "schoolName": "St. Dominic's Catholic School"
+        },
+        {
+          "studentName": "Gavin Camac",
+          "schoolName": "Saint George Independent Catholic School"
+        },
+        {
+          "studentName": "James Strimel",
+          "schoolName": "Saint George Independent Catholic School"
+        },
+        {
+          "studentName": "Hailey Andrews",
+          "schoolName": "Our Lady of Port Richmond Regional School"
+        },
+        {
+          "studentName": "Samantha Salazar",
+          "schoolName": "Mother of Divine Grace School"
+        },
+        {
+          "studentName": "Carly Bowe",
+          "schoolName": "Mother of Divine Grace School"
+        },
+        {
+          "studentName": "Gianna Ricci",
+          "schoolName": "Mother of Divine Grace School"
+        },
+        {
+          "studentName": "Madison Riley Collins",
+          "schoolName": "Maternity Blessed Virgin Mary Catholic Elementary School"
+        },
+        {
+          "studentName": "James Devlin",
+          "schoolName": "Our Lady of Calvary Catholic School"
+        },
+        {
+          "studentName": "Riley Michelle Kelly",
+          "schoolName": "Our Lady of Calvary Catholic School"
+        },
+        {
+          "studentName": "Leah Rettershofer",
+          "schoolName": "St. Laurentius Catholic School of Arts & Sciences"
+        },
+        {
+          "studentName": "Kassidy Czapor",
+          "schoolName": "St. Albert the Great Catholic School"
+        },
+        {
+          "studentName": "Nik Londhe",
+          "schoolName": "St. Albert the Great Catholic School"
+        },
+        {
+          "studentName": "Jackson Eckert",
+          "schoolName": "St. Albert the Great Catholic School"
+        },
+        {
+          "studentName": "Dylan Auty",
+          "schoolName": "St. Albert the Great Catholic School"
+        },
+        {
+          "studentName": "Eli Lloyd",
+          "schoolName": "Eli will be attending Father Judge High School for Boys!"
         }
       ]
     }
