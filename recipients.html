@@ -34,7 +34,7 @@ permalink: /recipients/
       {% for item in recipients.recipients %}
       <span class="eyebrow">{{ item.year | escape }} Recipients</span>
       <div class="grid grid-3" style="margin-bottom: 48px;">
-      {for student in item.students %}
+      {% for student in item.students %}
         <div class="recipient-card">
           <img src="{{ student.img | escape }}">
           <span class="recipient-year">{{ student.schoolName | escape }}</span>
