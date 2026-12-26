@@ -15,33 +15,31 @@ permalink: /recipients/
 <link rel="stylesheet" href="/css/style.css">
 <script src="/js/global.js" defer></script>
 <script>
-  function fitAllTexts() {
-    const boxes = document.getElementById("students-grid");
+function fitSchoolNames() {
+    document.querySelectorAll(".recipient-school").forEach(label => {
+        const maxSize = 0.85 * parseFloat(
+            getComputedStyle(document.documentElement).fontSize
+        );
+        const minSize = 9;
 
-    boxes.forEach(box => {
-      const text = box.querySelectorAll(".recipient-school");
-      if (!text) return;
+        label.style.fontSize = `${maxSize}px`;
 
-      // 1. Set a baseline font size to measure accurately
-      const baseSize = 100;
-      text.style.fontSize = baseSize + 'px';
+        let size = maxSize;
 
-      // 2. Compare the container's width to the text's natural width
-      const boxWidth = box.clientWidth;
-      const textWidth = text.scrollWidth;
+        while (label.scrollWidth > label.clientWidth && size > minSize) {
+            size = Math.max(minSize, size - 0.25);
+            label.style.fontSize = `${size}px`;
+        }
 
-      if (textWidth > 0 && boxWidth > 0) {
-        // 3. Calculate the exact ratio and apply the new font size
-        const newSize = (boxWidth / textWidth) * baseSize;
-        text.style.fontSize = newSize + 'px';
-      }
+        // Keep very long names readable on narrow screens.
+        label.style.whiteSpace =
+            label.scrollWidth > label.clientWidth ? "normal" : "nowrap";
     });
-  }
-  // Run immediately when the page loads
-  window.addEventListener('DOMContentLoaded', fitAllTexts);
-  // Automatically re-run whenever any container changes size
-  const observer = new ResizeObserver(() => fitAllTexts());
-  document.querySelectorAll('.fit-box').forEach(box => observer.observe(box));
+}
+
+document.addEventListener("DOMContentLoaded", fitSchoolNames);
+window.addEventListener("resize", fitSchoolNames);
+document.fonts.ready.then(fitSchoolNames);
 </script>
 </head>
 <body data-page="recipients">
