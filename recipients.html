@@ -16,7 +16,7 @@ permalink: /recipients/
 <script src="/js/global.js" defer></script>
 <script>
   function fitAllTexts() {
-    const boxes = document.getElementsByClassName("grid grid-3");
+    const boxes = document.getElementById("students-grid");
 
     boxes.forEach(box => {
       const text = box.querySelector(".recipient-school");
@@ -62,13 +62,13 @@ permalink: /recipients/
     <div class="container">
       {% for item in recipients.recipients %}
       <span class="eyebrow">{{ item.year | escape }} Recipients</span>
-      <div class="grid grid-3" style="margin-bottom: 48px;">
+      <div class="grid grid-3" id="students-grid" style="margin-bottom: 48px; width: 100%; overflow: hidden;">
       {% for student in item.students %}
         <div class="recipient-card">
           <img src="{{ student.image | default: '/images/recipients/38910a2a8d615cf8ca485212e8f1e592.jpg' | relative_url | escape }}" 
             alt="Image of {{ student.studentName | escape }}"
             style="display:block; width: 100%; border-radius: 10px; margin: auto auto 20px;">
-          <span class="recipient-school">{{ student.schoolName | escape }}</span>
+          <span class="recipient-school" style="display: inline-block; white-space: nowrap;">{{ student.schoolName | escape }}</span>
           <h3>{{ student.studentName | escape }}</h3>
           <p class="small">{{ student.description | escape }}</p>
         </div>
