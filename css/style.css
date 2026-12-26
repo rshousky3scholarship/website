@@ -344,7 +344,7 @@ section { padding: 72px 0; }
   border-radius: var(--radius);
   padding: 26px;
 }
-.recipient-year { font-family: var(--font-body); font-weight: 700; color: var(--gold-deep); font-size: 0.85rem; margin-bottom: 6px; display: block; text-transform: uppercase; letter-spacing: 0.06em; }
+.recipient-school { font-family: var(--font-body); font-weight: 700; color: var(--gold-deep); font-size: 0.85rem; margin-bottom: 6px; display: block; text-transform: uppercase; letter-spacing: 0.06em; }
 .placeholder-note {
   border: 1.5px dashed var(--parchment-line);
   border-radius: var(--radius);
