@@ -39,7 +39,7 @@ content:
   - name: global
     label: Global
     type: file
-    path: json/global.json
+    path: _data/global.json
     format: json
     fields:
       # Header
