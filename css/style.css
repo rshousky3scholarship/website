@@ -343,19 +343,30 @@ section { padding: 72px 0; }
   border: 1px solid var(--parchment-line);
   border-radius: var(--radius);
   padding: 26px;
+  min-width: 0;
+}
+.recipient-card img {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
 }
 .recipient-school {
-    font-family: var(--font-body);
-    font-weight: 700;
-    color: var(--gold-deep);
-    font-size: 0.85rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    display: block;
-    width: 100%;
-    min-width: 0;
-    margin-bottom: 6px;
-    white-space: nowrap;
+  display: block;
+  height: 1.4rem;
+  line-height: 1.4rem;
+  margin-bottom: 6px;
+  overflow: hidden;
+  white-space: nowrap;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+}
+@media (min-width: 881px) and (max-width: 1080px) {
+  .recipients-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 .placeholder-note {
@@ -365,48 +376,6 @@ section { padding: 72px 0; }
   color: var(--ink-soft);
   font-size: 0.95rem;
   background: var(--white);
-}
-
-#students-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-#students-grid .recipient-card {
-    min-width: 0;
-    box-sizing: border-box;
-}
-
-@media (max-width: 880px) {
-    #students-grid {
-        grid-template-columns: minmax(0, 1fr);
-    }
-}
-
-#students-grid {
-    width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 28px;
-}
-
-#students-grid .recipient-card {
-    min-width: 0;
-    box-sizing: border-box;
-}
-
-#students-grid .recipient-card img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-}
-
-@media (max-width: 880px) {
-    #students-grid {
-        grid-template-columns: minmax(0, 1fr);
-    }
 }
 
 /* ---------- Sponsors ---------- */
