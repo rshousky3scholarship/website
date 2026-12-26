@@ -28,6 +28,7 @@ function fitSchoolNames() {
 
         while (label.scrollWidth > label.clientWidth && size > minSize) {
             size = Math.max(minSize, size - 0.25);
+            label.style.whiteSpace = "nowrap";
             label.style.fontSize = `${size}px`;
         }
 
