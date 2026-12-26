@@ -15,9 +15,7 @@
       "text": "Ronnie's Story",
       "link": "/who-we-are/"
     },
-    "art": {
-      "image": "images/miscellaneous/rs=w_1280,h_1707.webp"
-    }
+    "image": "/images/miscellaneous/rs=w_1280,h_1707.webp"
   },
   "quickLinks": {
     "eyebrow": "Get Involved",
@@ -51,22 +49,22 @@
     "buttonLink": "/gallery/",
     "imageCarousel": [
       {
-        "image": "images/showcase/2026/Screenshot 2026-12-16 162605.png"
+        "image": "/images/showcase/2026/Screenshot 2026-12-16 162605.png"
       },
       {
-        "image": "images/showcase/2026/Screenshot 2026-12-16 162624.png"
+        "image": "/images/showcase/2026/Screenshot 2026-12-16 162624.png"
       },
       {
-        "image": "images/showcase/2026/Screenshot 2026-12-16 162633.png"
+        "image": "/images/showcase/2026/Screenshot 2026-12-16 162633.png"
       },
       {
-        "image": "images/showcase/2026/Screenshot 2026-12-16 162645.png"
+        "image": "/images/showcase/2026/Screenshot 2026-12-16 162645.png"
       },
       {
-        "image": "images/showcase/2026/Screenshot 2026-12-16 162709.png"
+        "image": "/images/showcase/2026/Screenshot 2026-12-16 162709.png"
       },
       {
-        "image": "images/showcase/2026/Screenshot 2026-12-16 162718.png"
+        "image": "/images/showcase/2026/Screenshot 2026-12-16 162718.png"
       }
     ]
   },
