@@ -36,7 +36,9 @@ permalink: /recipients/
       <div class="grid grid-3" style="margin-bottom: 48px;">
       {% for student in item.students %}
         <div class="recipient-card">
-          <img src="{{ student.image | default: '/images/recipients/38910a2a8d615cf8ca485212e8f1e592.jpg' | relative_url | escape }}" alt="Image of {{ student.studentName | escape }}">
+          <img src="{{ student.image | default: '/images/recipients/38910a2a8d615cf8ca485212e8f1e592.jpg' | relative_url | escape }}" 
+            alt="Image of {{ student.studentName | escape }}"
+            style="display:block; width: 100%; border-radius: 10px; margin: auto auto 20px;">
           <span class="recipient-year">{{ student.schoolName | escape }}</span>
           <h3>{{ student.studentName | escape }}</h3>
           <p class="small">{{ student.description | escape }}</p>
