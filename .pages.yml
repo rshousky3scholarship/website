@@ -78,7 +78,7 @@ content:
               min: 0
               max: 4
               collapsible:
-                summary: "Link #{index}"
+                summary: "{displayText}"
             fields:
               - name: displayText
                 label: Display Text
@@ -92,7 +92,35 @@ content:
           - name: shoutout
             label: Shoutout
             type: string
-          
+      # Pillars
+      - name: pillars
+        label: Pillars
+        type: object
+        list:
+          min: 4
+          max: 4
+          collapsible:
+            summary: "{title}"
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: string
+          - name: art
+            label: Art
+            type: object
+            fields:
+              - name: image
+                label: Image
+                type: image
+                options:
+                  media: pillars
+              - name: alt
+                label: Alternate Text
+                type: string
+            
   # Homepage
   - name: index
     label: Homepage
@@ -174,7 +202,7 @@ content:
               min: 3
               max: 3
               collapsible:
-                summary: "Link #{index}"
+                summary: "{title}"
             fields:  
               - name: title
                 label: Title
@@ -302,7 +330,7 @@ content:
               min: 3
               max: 5
               collapsible:
-                summary: "Timepoint #{index}"
+                summary: "{time} - {title}"
             fields:
               - name: time
                 label: Time
