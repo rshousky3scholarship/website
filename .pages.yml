@@ -153,7 +153,7 @@ content:
             label: Image
             type: image
             options:
-              media: ronnie
+              media: miscellaneous
       # Quick Links Section
       - name: quickLinks
         label: Quick Links Section
@@ -324,11 +324,18 @@ content:
           - name: description
             label: Description
             type: string
-          - name: image
-            label: Image
-            type: image
-            options:
-              media: miscellaneous
+          - name: art
+            label: Art
+            type: object
+            fields:
+              - name: image
+                label: Image
+                type: image
+                options:
+                  media: ronnie
+              - name: alt
+                label: Alternate Text
+                type: string
       # Purpose
       - name: purpose
         label: Purpose Section
