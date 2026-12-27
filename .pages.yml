@@ -292,7 +292,7 @@ content:
             type: string
           - name: description
             label: Description
-            type: string
+            type: text
       # Hero
       - name: hero
         label: Hero Section
@@ -351,7 +351,7 @@ content:
             type: string
           - name: description
             label: Description
-            type: string
+            type: text
           - name: art
             label: Art
             type: object
@@ -416,7 +416,7 @@ content:
             type: string
           - name: description
             label: Description
-            type: string
+            type: text
       # Hero
       - name: hero
         label: Hero Section
