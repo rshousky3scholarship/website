@@ -125,11 +125,17 @@
         },
         {
           "studentName": "Julian Batiz",
-          "image": "/images/recipients/2024/julian_batiz.jpg"
+          "image": "/images/recipients/julian_batiz.jpg"
         },
         {
           "studentName": "Evan Taylor",
           "image": "/images/recipients/2024/evan_taylor.jpg"
+        },
+        {
+          "studentName": "Patrick McNasby",
+          "schoolName": "St. George School",
+          "description": "Patrick displays similar qualities to Ronnie and we are blessed to be able to help out!",
+          "image": "/images/recipients/2024/patrick_mcnasby.jpg"
         }
       ]
     }
