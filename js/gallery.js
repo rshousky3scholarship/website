@@ -134,7 +134,7 @@ const GALLERY_EVENTS = [
       const n = ev.photos.length;
       const meta = [ev.date, `${n} ${n === 1 ? "photo" : "photos"}`].filter(Boolean).join(" · ");
       const body = n === 0
-        ? "<p class="placeholder-note">Check back later! Photos from this event are coming soon!</p>"
+        ? `<p class="placeholder-note">Check back later! Photos from this event are coming soon!</p>`
         : `<div class="gallery-grid">${ev.photos.map((p, pi) => `
             <button type="button" class="gallery-item" data-event="${ei}" data-photo="${pi}" aria-label="View photo: ${esc(p.title || "Photo " + (pi + 1))}">
               <img src="${esc(p.src)}" alt="${esc(p.alt || p.title || "")}" loading="lazy" decoding="async">
