@@ -109,6 +109,15 @@
           "description": "Eli will be attending Father Judge High School for Boys!"
         }
       ]
+    },
+    {
+      "year": "2024",
+      "students": [
+        {
+          "studentName": "Amanda Leeper",
+          "schoolName": "Mother of Divine Grace School"
+        }
+      ]
     }
   ],
   "callToAction": {
