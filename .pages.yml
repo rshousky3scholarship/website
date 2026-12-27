@@ -321,7 +321,14 @@ content:
             type: string
           - name: description
             label: Description
-            type: text
+            type: object
+            fields:
+              - name: paragraphOne
+                label: First Paragraph
+                type: text
+              - name: paragraphTwo
+                label: Second Paragraph
+                type: text
           # Timepoint
           - name: timeline
             label: Timeline
@@ -351,7 +358,14 @@ content:
             type: string
           - name: description
             label: Description
-            type: text
+            type: object
+            fields:
+              - name: paragraphOne
+                label: First Paragraph
+                type: text
+              - name: paragraphTwo
+                label: Second Paragraph
+                type: text
           - name: art
             label: Art
             type: object
