@@ -6,7 +6,7 @@
 const NAV_ITEMS = [
   { href: "/who-we-are/", label: "Who We Are", key: "who-we-are" },
   { href: "/sponsors/", label: "Our Sponsors", key: "sponsors" },
-/*  { href: "recipients.html", label: "Past Recipients", key: "recipients" }, */
+  { href: "recipients.html", label: "Recipients", key: "recipients" },
   { href: "/events/", label: "Events", key: "events" },
   { href: "/gallery/", label: "Gallery", key: "gallery" },
   { href: "/nominate/", label: "Nominate", key: "nominate" },
@@ -47,7 +47,7 @@ function renderHeader(activeKey) {
    (matched by each page"s data-page key). Edit this list to add or remove links. */
 const FOOTER_LINKS = [
   { href: "/who-we-are/", label: "Who We Are", key: "who-we-are" },
-/*  { href: "recipients.html", label: "Past Recipients", key: "recipients" }, */
+  { href: "recipients.html", label: "Recipients", key: "recipients" },
   { href: "/sponsors/", label: "Our Sponsors", key: "sponsors" },  
   { href: "/events/", label: "Events", key: "events" },
   { href: "/gallery/", label: "Gallery", key: "gallery" },
