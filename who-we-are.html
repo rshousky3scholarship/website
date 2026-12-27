@@ -36,7 +36,7 @@ permalink: /who-we-are/
         <div>
           <span class="eyebrow">{{ whoWeAre.history.eyebrow | escape }}</span>
           <h2>{{ whoWeAre.history.title | escape }}</h2>
-          <p>{{ whoWeAre.history.description | escape }}</p>
+          <p>{{ whoWeAre.history.description.paragraphOne | escape }}<br><br>{{ whoWeAre.history.description.paragraphTwo | escape }}</p>
         </div>
         <div class="timeline">
         {% for timepoint in whoWeAre.history.timeline %}
@@ -57,7 +57,7 @@ permalink: /who-we-are/
       <div class="grid grid-2" style="align-items:start;">
         <div>
           <h2>{{ whoWeAre.bio.title | escape }}</h2>
-          <p>{{ whoWeAre.bio.description | escape }}</p>
+          <p>{{ whoWeAre.bio.description.paragraphOne | escape }}<br><br>{{ whoWeAre.bio.description.paragraphTwo | escape }}</p>
         </div>
         <div class="hero-art">
           <img src="{{ whoWeAre.bio.art.image | relative_url | escape }}" alt="{{ whoWeAre.bio.art.alt | relative_url | escape }}">
