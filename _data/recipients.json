@@ -115,7 +115,21 @@
       "students": [
         {
           "studentName": "Amanda Leeper",
-          "schoolName": "Mother of Divine Grace School"
+          "schoolName": "Mother of Divine Grace School",
+          "image": "/images/recipients/2024/amanda_leeper.jpg"
+        },
+        {
+          "studentName": "Ryan Antonelli",
+          "schoolName": "St. George School",
+          "image": "/images/recipients/2024/ryan_antonelli.jpg"
+        },
+        {
+          "studentName": "Julian Batiz",
+          "image": "/images/recipients/2024/julian_batiz.jpg"
+        },
+        {
+          "studentName": "Evan Taylor",
+          "image": "/images/recipients/2024/evan_taylor.jpg"
         }
       ]
     }
