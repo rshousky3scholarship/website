@@ -4,11 +4,12 @@ permalink: /nominate/
 
 <!DOCTYPE html>
 <html lang="en">
+{% assign nominate = site.data.nominate %}
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nominate | Ronald A. Shousky III Memorial Scholarship</title>
-<meta name="description" content="Nominate a student for the Ronald A. Shousky III Memorial Scholarship. Forms for teachers and students.">
+<title>{{ nominate.webpage.title | escape }}</title>
+<meta name="description" content="{{ nominate.webpage.description | escape }}">
 <link rel="icon" type="image/png" href="/images/logos/favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/logos/icon-apple-touch.jpg">
 <link rel="stylesheet" href="/css/style.css">
@@ -22,27 +23,21 @@ permalink: /nominate/
   <!-- HERO -->
   <section class="hero" style="padding-bottom:0;">
     <div class="container" style="padding-bottom: 0;">
-      <span class="eyebrow">Nominate</span>
-      <h1>Recommend someone.</h1>
-      <p class="lead">Know a student who demonstrates faith, compassion, service, and resilience? Nominate them today!</p>
+      <span class="eyebrow">{{ nominate.hero.eyebrow | escape }}</span>
+      <h1>{{ nominate.hero.title | escape }}</h1>
+      <p class="lead">{{ nominate.hero.description | escape }}</p>
     </div>
   </section>
 
   <!-- APPS -->
   <section class="section-alt" style="padding: 35px">
     <div class="container">
-      {% if nominate.accepting == "Yes" %}
+      {% if nominate.switch == "Yes" %}
       <!-- Currently Accepting Applications -->
       <div class="card">
-        <span class="eyebrow">For Teachers</span>
-        <h3>Student Nomination Form</h3>
-        <p class="small">
-          Download and complete your portion of the nomination form.
-          <br>
-          Have the student nominee complete the application essay.
-          <br>
-          Email both parts combined as one document to us!
-        </p>
+        <span class="eyebrow">{{ nominate.accepting.eyebrow | escape }}</span>
+        <h3>{{ nominate.accepting.title | escape }}</h3>
+        <p class="small">{{ nominate.accepting.steps | escape }}</p>
         <div class="doc-row">
           <div>
             <div class="doc-title">Nomination Form</div>
@@ -50,15 +45,15 @@ permalink: /nominate/
           </div>
           <a href="forms/2027 Nomination Form.pdf" class="btn btn-outline" target="_blank" rel="noopener">Download</a>
         </div>
-        <p class="small">Email completed forms to <a href="mailto:rshousky3scholarship@gmail.com">rshousky3scholarship@gmail.com</a>.</p>
+        <p class="small">Email completed forms to <a href="mailto:rshousky3scholarship@gmail.com?subject=Nomination%20Form%20Submission">rshousky3scholarship@gmail.com</a>.</p>
       </div>
       {% else %}
       <!-- Not Accepting Applications -->
       <div class="no-apps-tier">
             <div class="no-apps-top">
               <div>
-                <h3 style="margin-bottom:6px;">Sorry, we're not currently accepting applications.</h3>
-                <p class="small" style="margin:0;">Please check back in January for the 2027 Ronald Albert Shousky III Memorial Scholarship Nomination & Application Forms. Thank You!</p>
+                <h3 style="margin-bottom:6px;">{{ nominate.notAccepting.title | escape }}</h3>
+                <p class="small" style="margin:0;">{{ nominate.notAccepting.description | escape }}</p>
               </div>
             </div>
       </div>
