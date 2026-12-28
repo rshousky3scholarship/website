@@ -31,7 +31,28 @@ permalink: /nominate/
   <!-- APPS -->
   <section class="section-alt" style="padding: 35px">
     <div class="container">
-
+      {% if nominate.accepting == "Yes" %}
+      <!-- Currently Accepting Applications -->
+      <div class="card">
+        <span class="eyebrow">For Teachers</span>
+        <h3>Student Nomination Form</h3>
+        <p class="small">
+          Download and complete your portion of the nomination form.
+          <br>
+          Have the student nominee complete the application essay.
+          <br>
+          Email both parts combined as one document to us!
+        </p>
+        <div class="doc-row">
+          <div>
+            <div class="doc-title">Nomination Form</div>
+            <div class="doc-meta">PDF</div>
+          </div>
+          <a href="forms/2027 Nomination Form.pdf" class="btn btn-outline" target="_blank" rel="noopener">Download</a>
+        </div>
+        <p class="small">Email completed forms to <a href="mailto:rshousky3scholarship@gmail.com">rshousky3scholarship@gmail.com</a>.</p>
+      </div>
+      {% else %}
       <!-- Not Accepting Applications -->
       <div class="no-apps-tier">
             <div class="no-apps-top">
@@ -41,37 +62,7 @@ permalink: /nominate/
               </div>
             </div>
       </div>
-
-      <!-- Currently Accepting Applications -->
-      <!div class="grid grid-2">
-        <div class="card">
-          <span class="eyebrow">For Teachers</span>
-          <h3>Student Nomination Form</h3>
-          <p class="small">Download and complete the nomination form, then email it to us.</p>
-          <div class="doc-row">
-            <div>
-              <div class="doc-title">Nomination Form</div>
-              <div class="doc-meta">PDF</div>
-            </div>
-            <a href="forms/2027 Nomination Form.pdf" class="btn btn-outline" target="_blank" rel="noopener">Download</a>
-          </div>
-          <p class="small">Email completed forms to <a href="mailto:rshousky3scholarship@gmail.com">rshousky3scholarship@gmail.com</a>.</p>
-        </div>
-
-        <div class="card">
-          <span class="eyebrow">For Students</span>
-          <h3>Scholarship Essay Form</h3>
-          <p class="small">Download and complete the essay prompt, then email it to us.</p>
-          <div class="doc-row">
-            <div>
-              <div class="doc-title">Essay Prompt</div>
-              <div class="doc-meta">PDF</div>
-            </div>
-            <a href="forms/2027 Application Form.pdf" class="btn btn-outline" target="_blank" rel="noopener">Download</a>
-          </div>
-          <p class="small">Email completed forms to <a href="mailto:rshousky3scholarship@gmail.com">rshousky3scholarship@gmail.com</a>.</p>
-        </div>
-      
+      {% endif %}
       </div>
     </div>
   </section>
