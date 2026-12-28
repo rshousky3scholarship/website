@@ -4,11 +4,12 @@ permalink: /sponsors/
 
 <!DOCTYPE html>
 <html lang="en">
+{% assign sponsors = site.data.sponsors %}
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Our Sponsors | Ronald A. Shousky III Memorial Scholarship</title>
-<meta name="description" content="Meet the sponsors who make the Ronald A. Shousky III Memorial Scholarship possible.">
+<title>{{ sponsors.webpage.title | escape }}</title>
+<meta name="description" content="{{ sponsors.webpage.description | escape }}">
 <link rel="icon" type="image/png" href="/images/logos/favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/logos/icon-apple-touch.jpg">
 <link rel="stylesheet" href="/css/style.css">
@@ -22,9 +23,9 @@ permalink: /sponsors/
   <!-- HERO -->
   <section class="hero" style="padding-bottom: 0;">
     <div class="container">
-      <span class="eyebrow">Our Sponsors</span>
-      <h1>Made possible by generous partners.</h1>
-      <p class="lead">This scholarship is made possible through the generosity of our family, friends, and the businesses who stand behind Ronnie's legacy.</p>
+      <span class="eyebrow">{{ sponsors.hero.eyebrow | escape }}</span>
+      <h1>{{ sponsors.hero.title | escape }}</h1>
+      <p class="lead">{{ sponsors.hero.description | escape }}</p>
     </div>
   </section>
 
@@ -33,17 +34,17 @@ permalink: /sponsors/
     <div class="container">
       <div class="sponsor-tier">
         <!--span class="eyebrow">Top Sponsor</span-->
+      {% for sponsor in sponsors.main %}
         <div class="sponsor-top">
           <div class="mark">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvjdvdjMAGZvMmuep7k7t71rFTfdObteXxQE243sJToQ&s">
+            <img src="{{ sponsor.image | relative_url | escape }}">
           </div>
           <div>
-            <h3 style="margin-bottom:6px;">Stock's Bakery</h3>
-            <p class="small" style="margin:0;">Our proud top supporter. Stock’s Bakery is a five-generation, 
-              family-owned bakery in Philadelphia’s Port Richmond neighborhood that has been operating since 1924. 
-              Stock's continued generosity allows us to expand our reach and help more students each year!</p>
+            <h3 style="margin-bottom:6px;">{{ sponsor.companyName | escape }}</h3>
+            <p class="small" style="margin:0;">{{ sponsor.description | escape }}</p>
           </div>
         </div>
+      {% endfor %}
       </div>
     </div>
   </section>
@@ -51,10 +52,10 @@ permalink: /sponsors/
   <!-- CONTACT -->
   <section class="section-light">
     <div class="container text-center">
-      <span class="eyebrow">Become a Sponsor</span>
-      <h2>Interested in sponsoring the fund?</h2>
-      <p style="max-width:52ch; margin:0 auto 1.6em;">Businesses and organizations can support students pursuing a Catholic high school education. Reach out and we'll share more about sponsorship opportunities.</p>
-      <a href="mailto:rshousky3scholarship@gmail.com" class="btn btn-gold">Email Us</a>
+      <span class="eyebrow">{{ sponsors.contact.eyebrow | escape }}</span>
+      <h2>{{ sponsors.contact.title | escape }}</h2>
+      <p style="max-width:52ch; margin:0 auto 1.6em;">{{ sponsors.contact.description | escape }}</p>
+      <a href="{{ sponsors.contact.buttonLink | escape }}" class="btn btn-gold">{{ sponsors.contact.buttonText | escape }}</a>
     </div>
   </section>
 </main>
