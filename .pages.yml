@@ -265,6 +265,9 @@ content:
             list: 
               min: 3
               max: 7
+              collapsible:
+                collapsed: true
+                summary: "Image #{index}"
             fields:
               - name: image
                 label: Image
@@ -544,6 +547,7 @@ content:
         list:
           min: 1
           collapsible:
+            collapsed: true
             summary: "{year}"
         fields:
           - name: year
@@ -555,6 +559,7 @@ content:
             list:
               min: 1
               collapsible:
+                collapsed: true
                 summary: "{studentName}"
             fields:
               - name: studentName
@@ -801,6 +806,7 @@ content:
         list:
           min: 1
           collapsible:
+            collapsed: true
             summary: "{eventName}"
         fields:
           - name: eventName
@@ -837,6 +843,7 @@ content:
             list:
               min: 1
               collapsible:
+                collapsed: true
                 summary: "Image #{index}"
             fields:
               - name: image
