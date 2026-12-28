@@ -832,6 +832,15 @@ content:
               - name: image
                 label: Image
                 type: image
+              - name: alt
+                label: Alternate Text
+                type: string
+              - name: title
+                label: Title
+                type: string
+              - name: description
+                label: Description
+                type: text
       # Contact
       - name: contact
         label: Contact Section
