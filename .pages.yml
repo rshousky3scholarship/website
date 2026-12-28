@@ -34,11 +34,6 @@ media:
     input: images/recipients
     output: /images/recipients
 
-  - name: sponsors
-    label: Sponsors Images
-    input: images/sponsors
-    output: /images/sponsors
-    
 content:
   # Global
   - name: global
@@ -459,9 +454,6 @@ content:
             type: text
           - name: image
             label: Image
-            type: image
-            options:
-              media: sponsors
       # Contact
       - name: contact
         label: Contact Section
@@ -625,10 +617,36 @@ content:
                 type: string
               - name: eventDate
                 label: Event Date
-                type: date
+                type: object
+                fields:
+                  - name: day
+                    label: Day
+                    type: select
+                    options:
+                      placeholder: DD
+                      values: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31"]
+                  - name: month
+                    label: Month
+                    type: select
+                    options:
+                      placeholder: MMM
+                      values: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+                  - name: year
+                    label: Year
+                    type: string
               - name: eventTime
                 label: Event Time
-                type: string
+                type: object
+                fields:
+                  - name: hour
+                    label: Hour
+                    type: string
+                    placeholder: 00:00
+                  - name: ampm
+                    label: AM/PM
+                    type: select
+                    options:
+                      values: ["AM", "PM"]
               - name: eventDescription
                 label: Event Description
                 type: text
@@ -638,7 +656,7 @@ content:
               - name: venueAddress
                 label: Venue Address
                 type: string
-      # Past
+      # Upcoming
       - name: past
         label: Past Event Section
         type: object
@@ -653,7 +671,6 @@ content:
             label: Events
             type: object
             list:
-              max: 3
               collapsible:
                 summary: "{eventName}"
             fields:
@@ -662,7 +679,23 @@ content:
                 type: string
               - name: eventDate
                 label: Event Date
-                type: date
+                type: object
+                fields:
+                  - name: day
+                    label: Day
+                    type: select
+                    options:
+                      placeholder: DD
+                      values: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31"]
+                  - name: month
+                    label: Month
+                    type: select
+                    options:
+                      placeholder: MMM
+                      values: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+                  - name: year
+                    label: Year
+                    type: string
               - name: eventDescription
                 label: Event Description
                 type: text
