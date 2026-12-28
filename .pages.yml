@@ -788,14 +788,13 @@ content:
             label: Description
             type: text
       - name: faqs
-        label: Add a Custom FAQ
+        label: Custom FAQs
         type: object
+        description: Make sure to include a question mark at the end of a question. To include linked text in an answer or edit existing default FAQs, contact Regan.
         fields:
           - name: question
             label: Question
-            type: string
-            description: Make sure to include a question mark at the end.
+            type: string 
           - name: answer
             label: Answer
             type: text
-            description: To include linked text in an answer or edit existing default FAQs, contact Regan.
