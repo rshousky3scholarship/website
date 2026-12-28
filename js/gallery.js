@@ -21,7 +21,7 @@
 const GALLERY_EVENTS = [
   {% for event in gallery.gallery %}
   {
-    id: "{{ event.eventName | jsonify }}".replaceAll(' ', ''),
+    id: "{{ event.eventName | jsonify }}",
     title: "{{ event.eventName | jsonify }}",
     date: "{{ event.eventDate.month | jsonify }} {{ event.eventDate.day | jsonify }}, {{ event.eventDate.year | jsonify }}",
     blurb: "{{ event.description | jsonify }}",
