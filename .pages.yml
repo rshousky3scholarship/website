@@ -832,6 +832,8 @@ content:
               - name: image
                 label: Image
                 type: image
+                options:
+                  media: gallery
               - name: alt
                 label: Alternate Text
                 type: string
