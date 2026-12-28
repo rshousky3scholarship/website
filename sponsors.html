@@ -10,8 +10,8 @@ permalink: /sponsors/
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ sponsors.webpage.title | escape }}</title>
 <meta name="description" content="{{ sponsors.webpage.description | escape }}">
-<link rel="icon" type="image/png" href="/images/logos/favicon.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/images/logos/icon-apple-touch.jpg">
+<link rel="icon" type="image/png" href="{{ site.data.global.icons.favicon | relative_url | escape }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ site.data.global.icons.appleTouch | relative_url | escape }}">
 <link rel="stylesheet" href="/css/style.css">
 <script src="/js/global.js" defer></script>
 </head>
