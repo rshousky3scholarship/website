@@ -755,6 +755,104 @@ content:
           - name: buttonLink
             label: Button Link
             type: string
+    # Gallery Page
+  - name: gallery
+    label: Gallery
+    type: file
+    path: _data/gallery.json
+    format: json
+    fields:
+      # Webpage
+      - name: webpage
+        label: Webpage
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+      # Hero
+      - name: hero
+        label: Hero Section
+        type: object
+        fields:
+          - name: eyebrow
+            label: Eyebrow
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+      # Gallery
+      - name: gallery
+        label: Gallery Section
+        type: object
+        list:
+          min: 1
+          collapsible:
+            summary: "{groupName}"
+        fields:
+          - name: eventName
+            label: Event Name
+            type: string
+          - name: eventDate
+            label: Event Date
+            type: object
+            fields:
+              - name: day
+                label: Day
+                type: select
+                options:
+                  placeholder: DD
+                  values: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31"]
+              - name: month
+                label: Month
+                type: select
+                options:
+                  placeholder: MMM
+                  values: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+              - name: year
+                label: Year
+                type: select
+                options:
+                  placeholder: YYYY
+                  values: ["2025", "2026", "2027", "2028", "2029", "2030", "2031", "2032", "2033", "2034", "2035", "2036", "2037", "2038", "2039", "2040", "2041", "2042", "2043", "2044", "2045"]
+          - name: images
+            label: Images
+            type: object
+            list:
+              min: 1
+              collapsible:
+                summary: "Image #{index}"
+            fields:
+              - name: image
+                label: Image
+                type: image
+      # Contact
+      - name: contact
+        label: Contact Section
+        type: object
+        fields:
+          - name: eyebrow
+            label: Eyebrow
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: buttonText
+            label: Button Text
+            type: string
+          - name: buttonLink
+            label: Button Link
+            type: string
+    
   # FAQ Page
   - name: faq
     label: FAQ
