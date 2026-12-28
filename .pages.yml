@@ -193,11 +193,18 @@ content:
               - name: link
                 label: Link
                 type: string
-          - name: image
-            label: Image
-            type: image
-            options:
-              media: miscellaneous
+          - name: art
+            label: Art
+            type: object
+            fields:
+              - name: image
+                label: Image
+                type: image
+                options:
+                  media: miscellaneous
+              - name: alt
+                label: Alternate Text
+                type: string
       # Quick Links
       - name: quickLinks
         label: Quick Links Section
