@@ -618,7 +618,7 @@ content:
             type: object
             list:
               collapsible:
-                summary: "{eventName}"
+                summary: "{month} {day}, {year} - {eventName}"
             fields:
               - name: eventName
                 label: Event Name
@@ -686,7 +686,7 @@ content:
             type: object
             list:
               collapsible:
-                summary: "{eventName}"
+                summary: "{month} {day}, {year} - {eventName}"
             fields:
               - name: eventName
                 label: Event Name
