@@ -1,0 +1,27 @@
+{
+  "webpage": {
+    "title": "Nominate | Ronald A. Shousky III Memorial Scholarship",
+    "description": "Nominate a student for the Ronald A. Shousky III Memorial Scholarship. Forms for teachers and students."
+  },
+  "hero": {
+    "eyebrow": "Nominate",
+    "title": "Recommend someone.",
+    "description": "Know a student who demonstrates faith, compassion, service, and resilience? Nominate them today!"
+  },
+  "app": {
+    "switch": "No",
+    "accepting": {
+      "eyebrow": "For Teachers",
+      "title": "Student Nomination Form",
+      "steps": "Download and complete your portion of the nomination form.\n\nHave the student nominee complete the application essay.\n\nEmail both parts combined as one document to us!"
+    },
+    "notAccepting": {
+      "title": "Sorry, we're not currently accepting applications.",
+      "description": "Please check back in January for the 2027 Ronald Albert Shousky III Memorial Scholarship Nomination & Application Forms. Thank You!"
+    },
+    "pillars": {
+      "eyebrow": "What We Look For",
+      "title": "Students who stand out!"
+    }
+  }
+}
