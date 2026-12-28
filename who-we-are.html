@@ -20,7 +20,7 @@ permalink: /who-we-are/
 <header class="site-header" id="site-header"></header>
 
 <main>
-
+  <!-- HERO -->
   <section class="hero" style="padding-bottom:0;">
     <div class="container" style="padding-bottom:56px;">
       <span class="eyebrow">{{ whoWeAre.hero.eyebrow | escape }}</span>
@@ -130,7 +130,7 @@ permalink: /who-we-are/
       <div class="grid grid-4">
       {% for pillar in site.data.global.pillars %}
         <div class="card">
-          <img src="{{ pillar.art.image | relative_url | escape }}" alt="{{ pillar.art.alt | relative_url | escape }}" style="display:block; width: 100%; border-radius: 10px; margin: auto auto 20px;">
+          <img src="{{ pillar.art.image | relative_url | escape }}" alt="{{ pillar.art.alt | escape }}" style="display:block; width: 100%; border-radius: 10px; margin: auto auto 20px;">
           <h3>{{ pillar.title | escape }}</h3>
           <p class="small">{{ pillar.description | escape }}</p>
         </div>
@@ -149,7 +149,6 @@ permalink: /who-we-are/
       <a href="{{ whoWeAre.mission.buttonLink | escape }}" class="btn btn-gold">{{ whoWeAre.mission.buttonText | escape }}</a>
     </div>
   </section>
-
 </main>
 
 <footer class="site-footer" id="site-footer"></footer>
