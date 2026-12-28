@@ -11,23 +11,7 @@
   "upcoming": {
     "eyebrow": "Upcoming",
     "title": "Save the Date!",
-    "events": [
-      {
-        "eventName": "Gift of Life Donor Dash 2027",
-        "eventDate": {
-          "day": "18",
-          "month": "Apr",
-          "year": "2027"
-        },
-        "eventTime": {
-          "hour": "8:00",
-          "ampm": "AM"
-        },
-        "eventDescription": "Come on out and join the Shousky Sailors as we honor Ronnie during the 30th Annual Gift of Life Donor Dash!",
-        "eventVenue": "Marine Parade Grounds at the Philadelphia Navy Yard",
-        "venueAddress": "4747 S Broad St, Philadelphia, PA 19112"
-      }
-    ]
+    "events": []
   },
   "past": {
     "eyebrow": "Past",
