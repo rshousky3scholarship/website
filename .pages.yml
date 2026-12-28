@@ -787,6 +787,7 @@ content:
           - name: description
             label: Description
             type: text
+      # FAQ Section
       - name: faqs
         label: Custom FAQs
         type: object
