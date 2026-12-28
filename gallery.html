@@ -4,11 +4,12 @@ permalink: /gallery/
 
 <!DOCTYPE html>
 <html lang="en">
+{% assign gallery = site.data.gallery %}
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gallery | Ronald A. Shousky III Memorial Scholarship</title>
-<meta name="description" content="Photos from the events that support the Ronald A. Shousky III Memorial Scholarship.">
+<title>{{ gallery.webpage.title | escape }}</title>
+<meta name="description" content="{{ gallery.webpage.description | escape }}">
 <link rel="icon" type="image/png" href="/images/logos/favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/logos/icon-apple-touch.jpg">
 <link rel="stylesheet" href="/css/style.css">
@@ -23,9 +24,9 @@ permalink: /gallery/
   <!-- HERO -->
   <section class="hero" style="padding-bottom:0;">
     <div class="container" style="padding-bottom: 0;">
-      <span class="eyebrow">Gallery</span>
-      <h1>Moments from our events.</h1>
-      <p class="lead">Photos from the events and community nights that support the scholarship. Select any photo to see the story behind it!</p>
+      <span class="eyebrow">{{ gallery.hero.eyebrow | escape }}</span>
+      <h1>{{ gallery.hero.title | escape }}</h1>
+      <p class="lead">{{ gallery.hero.description | escape }}</p>
     </div>
   </section>
 
@@ -42,10 +43,10 @@ permalink: /gallery/
   <!-- CONTACT -->
   <section class="section-dark text-center">
     <div class="container">
-      <span class="eyebrow">Have Photos to Share?</span>
-      <h2>Send us your favorite moments.</h2>
-      <p style="max-width:52ch; margin:0 auto 1.6em;">If you took pictures at one of our events, we would love to add them to the gallery!</p>
-      <a href="mailto:rshousky3scholarship@gmail.com?subject=Event%20photos" class="btn btn-gold">Email Your Photos</a>
+      <span class="eyebrow">{{ gallery.contact.eyebrow | escape }}</span>
+      <h2>{{ gallery.contact.title | escape }}</h2>
+      <p style="max-width:52ch; margin:0 auto 1.6em;">{{ gallery.contact.description | escape }}</p>
+      <a href="{{ gallery.contact.buttonLink | escape }}" class="btn btn-gold">{{ gallery.contact.buttonText | escape }}</a>
     </div>
   </section>
 </main>
