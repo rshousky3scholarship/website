@@ -33,9 +33,18 @@
         "year": "2026"
       },
       "images": [
-        {
-          "image": "/images/gallery/phillies/785679809_1018083561212795_5749234451475261288_n.jpg"
-        }
+        {"image": "/images/gallery/phillies/785679809_1018083561212795_5749234451475261288_n.jpg"}
+        {"image": "/images/gallery/phillies/784435364_1018082481212903_5609253499769050630_n.jpg" },
+        {"image": "/images/gallery/phillies/778985324_1018082837879534_1620191220178709685_n.jpg" },
+        {"image": "/images/gallery/phillies/785603353_1018082431212908_2847084636291734367_n.jpg" },
+        {"image": "/images/gallery/phillies/786072927_1018083257879492_5258354668514214801_n.jpg" },
+        {"image": "/images/gallery/phillies/785603347_1018083441212807_3644552960977003623_n.jpg" },
+        {"image": "/images/gallery/phillies/778985154_1018083551212796_3495238721459416129_n.jpg" },
+        {"image": "/images/gallery/phillies/783858257_1018083417879476_6567256968730902120_n.jpg" },
+        {"image": "/images/gallery/phillies/784005220_1018082624546222_308761263592572053_n.jpg" },
+        {"image": "/images/gallery/phillies/778984897_1018082517879566_5781592506919218728_n.jpg" },
+        {"image": "/images/gallery/phillies/778985080_1018083367879481_6912293883384621070_n.jpg" },
+        {"image": "/images/gallery/phillies/778985025_1018082811212870_3028028344524760476_n.jpg" }
       ]
     }
   ],
