@@ -57,6 +57,11 @@ content:
             type: image
             options:
               media: logos
+          - name: favicon
+            label: Favicon
+            type: image
+            options:
+              media: logos
       # Footer
       - name: footer
         label: Footer
