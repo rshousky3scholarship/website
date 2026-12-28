@@ -34,6 +34,11 @@ media:
     input: images/recipients
     output: /images/recipients
 
+  - name: sponsors
+    label: Sponsor Images
+    input: images/sponsors
+    output: /images/sponsors
+
 content:
   # Global
   - name: global
@@ -455,6 +460,8 @@ content:
           - name: image
             label: Image
             type: image
+            options:
+              media: sponsors
       # Contact
       - name: contact
         label: Contact Section
