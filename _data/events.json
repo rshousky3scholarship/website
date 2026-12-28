@@ -1,0 +1,27 @@
+{
+  "webpage": {
+    "title": "Events | Ronald A. Shousky III Memorial Scholarship",
+    "description": "Upcoming and past events supporting the Ronald A. Shousky III Memorial Scholarship."
+  },
+  "hero": {
+    "eyebrow": "Events",
+    "title": "Come spend the day with us.",
+    "description": "Our events bring the community together in Ronnie's honor, and each one helps us fund more students' education."
+  },
+  "upcoming": {
+    "eyebrow": "Upcoming",
+    "title": "Save the Date!"
+  },
+  "past": {
+    "eyebrow": "Past",
+    "title": "Thanks for Coming!",
+    "buttonText": "See Photos from Our Events",
+    "buttonLink": "/gallery/"
+  },
+  "contact": {
+    "eyebrow": "Want to Help?",
+    "title": "Volunteer at or sponsor an upcoming event!",
+    "buttonText": "Get in Touch",
+    "buttonLink": "mailto:rshousky3scholarship@gmail.com"
+  }
+}
