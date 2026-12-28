@@ -23,7 +23,7 @@ const GALLERY_EVENTS = [
   {
     id: {{ event.eventName | jsonify }},
     title: {{ event.eventName | jsonify }},
-    date: {{ event.eventDate.month | jsonify }} {{ event.eventDate.day | jsonify }}, {{ event.eventDate.year | jsonify }},
+    date: {{ event.eventDate.month | jsonify }} + " " + {{ event.eventDate.day | jsonify }} + ", " + {{ event.eventDate.year | jsonify }},
     blurb: {{ event.description | jsonify }},
     photos: [
       {% for image in event.images %}
