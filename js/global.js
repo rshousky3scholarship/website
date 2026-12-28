@@ -26,7 +26,7 @@ function renderHeader(activeKey) {
    {% assign header = site.data.global.header %}
     <div class="nav-row">
       <a href="https://ronaldashousky3memorialscholarship.com" class="brand">
-        <img src="{{ header.logo | relative_url | escape }}" alt="Ronald A. Shousky III Memorial Scholarship" id="headerLogo">
+        <img src="{{ header.logo | relative_url | jsonify }}" alt="Ronald A. Shousky III Memorial Scholarship" id="headerLogo">
       </a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -73,8 +73,8 @@ function renderFooter(activeKey) {
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img src="{{ footer.logo | relative_url | escape }}" alt="Ronald A. Shousky III Memorial Scholarship" id="footerLogo">
-          <p style="color:#B9C6DA; max-width:34ch;">{{ footer.text | escape }}</p>
+          <img src="{{ footer.logo | relative_url | jsonify }}" alt="Ronald A. Shousky III Memorial Scholarship" id="footerLogo">
+          <p style="color:#B9C6DA; max-width:34ch;">{{ footer.text | jsonify }}</p>
         </div>
         <div>
           <h4>Explore</h4>
@@ -85,17 +85,17 @@ function renderFooter(activeKey) {
         <div>
           <h4>Get In Touch</h4>
           <ul class="footer-links" id="footerExternalLinks">
-            <li><a href="mailto:{{ footer.email | escape }}">{{ footer.email | escape }}</a></li>
-            <li>{{ footer.address | escape }}</li>
+            <li><a href="mailto:{{ footer.email | jsonify }}">{{ footer.email | jsonify }}</a></li>
+            <li>{{ footer.address | jsonify }}</li>
             {% for link in footer.externalLinks %}
-            <li><a href="{{ link.link | escape }}">{{ link.displayText | escape }}</a></li>
+            <li><a href="{{ link.link | jsonify }}">{{ link.displayText | jsonify }}</a></li>
             {% endfor %}
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; <span id="year"></span> <span>{{ footer.copyright | escape }}</span></span>
-        <span>{{ footer.shoutout | escape }}</span>
+        <span>&copy; <span id="year"></span> <span>{{ footer.copyright | jsonify }}</span></span>
+        <span>{{ footer.shoutout | jsonify }}</span>
       </div>
     </div>
   `;
