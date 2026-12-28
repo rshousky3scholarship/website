@@ -454,6 +454,7 @@ content:
             type: text
           - name: image
             label: Image
+            type: image
       # Contact
       - name: contact
         label: Contact Section
@@ -641,7 +642,6 @@ content:
                   - name: hour
                     label: Hour
                     type: string
-                    placeholder: 00:00
                   - name: ampm
                     label: AM/PM
                     type: select
