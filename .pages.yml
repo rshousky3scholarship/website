@@ -962,6 +962,101 @@ content:
               - name: title
                 label: Title
                 type: string
+
+  # Donate Page
+  - name: donate
+    label: Donate
+    type: file
+    path: _data/donate.json
+    format: json
+    fields:
+      # Webpage
+      - name: webpage
+        label: Webpage
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+      # Hero
+      - name: hero
+        label: Hero Section
+        type: object
+        fields:
+          - name: eyebrow
+            label: Eyebrow
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+      # Online
+      - name: online
+        label: Section One
+        type: object
+        fields:
+          - name: eyebrow
+            label: Eyebrow
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: buttonText
+            label: Button Text
+            type: string
+          - name: buttonLink
+            label: Button Link
+            type: string
+      # Mail
+      - name: mail
+        label: Section Two
+        type: object
+        fields:
+          - name: eyebrow
+            label: Eyebrow
+            type: string
+          - name: title
+            label: Title
+            type: string
+      # Impact
+      - name: impact
+        label: Impact Section
+        type: object
+        fields:
+          - name: eyebrow
+            label: Eyebrow
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+      # Contact
+      - name: contact
+        label: Contact Section
+        type: object
+        fields:
+          - name: eyebrow
+            label: Eyebrow
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: buttonText
+            label: Button Text
+            type: string
+          - name: buttonLink
+            label: Button Link
+            type: string
   
   # FAQ Page
   - name: faq
