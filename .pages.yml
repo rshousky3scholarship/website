@@ -35,7 +35,7 @@ media:
     output: /images/recipients
 
   - name: sponsors
-    label: Recipients Images
+    label: Sponsors Images
     input: images/sponsors
     output: /images/sponsors
     
