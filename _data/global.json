@@ -1,4 +1,8 @@
 {
+  "icons": {
+    "favicon": "/images/logos/favicon.png",
+    "appleTouch": "/images/logos/icon-apple-touch.jpg"
+  },
   "header": {
     "logo": "/images/logos/logo-horizontal.png"
   },
