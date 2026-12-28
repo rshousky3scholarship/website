@@ -47,6 +47,21 @@ content:
     path: _data/global.json
     format: json
     fields:
+      # Icons
+      - name: icons
+        label: Icons
+        type: object
+        fields:
+          - name: favicon
+            label: Favicon
+            type: image
+            options:
+              media: logos
+          - name: appleTouch
+            label: Apple Touch Icon
+            type: image
+            options:
+              media: logos
       # Header
       - name: header
         label: Header
@@ -54,11 +69,6 @@ content:
         fields:
           - name: logo
             label: Logo
-            type: image
-            options:
-              media: logos
-          - name: favicon
-            label: Favicon
             type: image
             options:
               media: logos
