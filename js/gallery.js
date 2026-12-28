@@ -21,13 +21,13 @@
 const GALLERY_EVENTS = [
   {% for event in gallery.gallery %}
   {
-    id: "'{{ event.eventName | jsonify }}'",
-    title: "{{ event.eventName | jsonify }}",
-    date: "{{ event.eventDate.month | jsonify }} {{ event.eventDate.day | jsonify }}, {{ event.eventDate.year | jsonify }}",
-    blurb: "{{ event.description | jsonify }}",
+    id: {{ event.eventName | jsonify }},
+    title: {{ event.eventName | jsonify }},
+    date: {{ event.eventDate.month | jsonify }} {{ event.eventDate.day | jsonify }}, {{ event.eventDate.year | jsonify }},
+    blurb: {{ event.description | jsonify }},
     photos: [
       {% for image in event.images %}
-      { src: "{{ image.image | relative_url | jsonify }}", alt: "{{ image.alt | jsonify }}", title: "{{ image.title | jsonify }}", description: "{{ image.description | jsonify }}" },
+      { src: {{ image.image | relative_url | jsonify }}, alt: {{ image.alt | jsonify }}, title: {{ image.title | jsonify }}, description: {{ image.description | jsonify }} },
       {% endfor %}
     ],
   },
