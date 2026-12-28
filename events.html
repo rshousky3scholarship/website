@@ -34,7 +34,7 @@ permalink: /events/
     <div class="container">
       <span class="eyebrow">{{ events.upcoming.eyebrow | escape }}</span>
       <h2 style="margin-bottom:1em;">{{ events.upcoming.title | escape }}</h2>
-
+    {% if events.upcoming.events == empty %}
       <div class="no-apps-tier">
         <div class="no-apps-top">
           <div>
@@ -43,7 +43,7 @@ permalink: /events/
           </div>
         </div>
       </div>
-      
+    {% else %}
       <div class="grid grid-2">
       {% for event in events.upcoming.events %}
         <div class="event-card">
@@ -60,6 +60,7 @@ permalink: /events/
         </div>
       {% endfor %}
       </div>
+    {% endif %}
     </div>
   </section>
 
