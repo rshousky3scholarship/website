@@ -540,7 +540,7 @@ content:
             label: Description
             type: text
       # Student Recipients
-      - name: students
+      - name: recipients
         label: Recipients Section
         type: object
         list:
