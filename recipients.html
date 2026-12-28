@@ -34,7 +34,7 @@ document.fonts.ready.then(fitSchoolNames);
 <header class="site-header" id="site-header"></header>
 
 <main>
-
+  <!-- HERO -->
   <section class="hero" style="padding-bottom:0;">
     <div class="container" style="padding-bottom: 0px;">
       <span class="eyebrow">{{ recipients.hero.eyebrow | escape }}</span>
@@ -43,6 +43,7 @@ document.fonts.ready.then(fitSchoolNames);
     </div>
   </section>
 
+  <!-- STUDENT RECIPIENTS -->
   <section class="section-alt">
     <div class="container">
       {% for item in recipients.recipients %}
@@ -62,6 +63,7 @@ document.fonts.ready.then(fitSchoolNames);
     </div>
   </section>
 
+  <!-- CALL TO ACTION -->
   <section class="text-center">
     <div class="container">
       <span class="eyebrow">{{ recipients.callToAction.eyebrow | escape }}</span>
@@ -69,7 +71,6 @@ document.fonts.ready.then(fitSchoolNames);
       <a href="{{ recipients.callToAction.buttonLink | escape }}" class="btn btn-primary" style="margin-top:1em;">{{ recipients.callToAction.buttonText | escape }}</a>
     </div>
   </section>
-
 </main>
 
 <footer class="site-footer" id="site-footer"></footer>
