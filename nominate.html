@@ -32,12 +32,12 @@ permalink: /nominate/
   <!-- APPS -->
   <section class="section-alt" style="padding: 35px">
     <div class="container">
-      {% if nominate.switch == "Yes" %}
+      {% if nominate.app.switch == "Yes" %}
       <!-- Currently Accepting Applications -->
       <div class="card">
-        <span class="eyebrow">{{ nominate.accepting.eyebrow | escape }}</span>
-        <h3>{{ nominate.accepting.title | escape }}</h3>
-        <p class="small">{{ nominate.accepting.steps | escape }}</p>
+        <span class="eyebrow">{{ nominate.app.accepting.eyebrow | escape }}</span>
+        <h3>{{ nominate.app.accepting.title | escape }}</h3>
+        <p class="small">{{ nominate.app.accepting.steps | escape }}</p>
         <div class="doc-row">
           <div>
             <div class="doc-title">Nomination Form</div>
@@ -52,8 +52,8 @@ permalink: /nominate/
       <div class="no-apps-tier">
             <div class="no-apps-top">
               <div>
-                <h3 style="margin-bottom:6px;">{{ nominate.notAccepting.title | escape }}</h3>
-                <p class="small" style="margin:0;">{{ nominate.notAccepting.description | escape }}</p>
+                <h3 style="margin-bottom:6px;">{{ nominate.app.notAccepting.title | escape }}</h3>
+                <p class="small" style="margin:0;">{{ nominate.app.notAccepting.description | escape }}</p>
               </div>
             </div>
       </div>
