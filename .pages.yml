@@ -57,6 +57,7 @@ content:
             type: image
             options:
               media: logos
+            hidden: true
       # Footer
       - name: footer
         label: Footer
