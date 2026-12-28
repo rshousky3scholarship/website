@@ -1,0 +1,25 @@
+{
+  "webpage": {
+    "title": "Our Sponsors | Ronald A. Shousky III Memorial Scholarship",
+    "description": "Meet the sponsors who make the Ronald A. Shousky III Memorial Scholarship possible."
+  },
+  "hero": {
+    "eyebrow": "Our Sponsors",
+    "title": "Made possible by generous partners.",
+    "description": "This scholarship is made possible through the generosity of our family, friends, and the businesses who stand behind Ronnie's legacy."
+  },
+  "main": [
+    {
+      "companyName": "Stock's Bakery",
+      "description": "Our proud top supporter. Stock’s Bakery is a five-generation, family-owned bakery in Philadelphia’s Port Richmond neighborhood that has been operating since 1924. Stock's continued generosity allows us to expand our reach and help more students each year!",
+      "image": "/images/sponsors/stocks_bakery.jpg"
+    }
+  ],
+  "contact": {
+    "eyebrow": "Become a Sponsor",
+    "title": "Interested in sponsoring the fund?",
+    "description": "Businesses and organizations can support students pursuing a Catholic high school education. Reach out and we'll share more about sponsorship opportunities.",
+    "buttonText": "Email Us",
+    "buttonLink": "mailto:rshousky3scholarship@gmail.com"
+  }
+}
