@@ -9,7 +9,7 @@
     "description": "Know a student who demonstrates faith, compassion, service, and resilience? Nominate them today!"
   },
   "app": {
-    "switch": "No",
+    "switch": "Yes",
     "accepting": {
       "eyebrow": "For Teachers",
       "title": "Student Nomination Form",
