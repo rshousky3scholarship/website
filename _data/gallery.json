@@ -1,0 +1,36 @@
+{
+  "webpage": {
+    "title": "Gallery | Ronald A. Shousky III Memorial Scholarship",
+    "description": "Photos from the events that support the Ronald A. Shousky III Memorial Scholarship."
+  },
+  "hero": {
+    "eyebrow": "Gallery",
+    "title": "Moments from our events.",
+    "description": "Photos from the events and community nights that support the scholarship. Select any photo to see the story behind it!"
+  },
+  "gallery": [
+    {
+      "eventName": "Cornhole Tournament",
+      "eventDate": {
+        "day": "17",
+        "month": "Oct",
+        "year": "2026"
+      },
+      "images": [
+        {
+          "image": "/images/gallery/cornhole/854577797_1064977149856769_2578019541909584121_n.jpg"
+        },
+        {
+          "image": "/images/gallery/cornhole/854127435_1064977203190097_3733985695627352626_n.jpg"
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "eyebrow": "Have Photos to Share?",
+    "title": "Send us your favorite moments.",
+    "description": "If you took pictures at one of our events, we would love to add them to the gallery!",
+    "buttonText": "Email Your Photos",
+    "buttonLink": "mailto:rshousky3scholarship@gmail.com"
+  }
+}
