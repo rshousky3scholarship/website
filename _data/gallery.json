@@ -46,7 +46,30 @@
         {"image": "/images/gallery/phillies/778985080_1018083367879481_6912293883384621070_n.jpg" },
         {"image": "/images/gallery/phillies/778985025_1018082811212870_3028028344524760476_n.jpg" }
       ]
-    }
+    },
+    {
+      "eventName": "Bingo Fundraiser",
+      "eventDate": {
+        "day": "07",
+        "month": "Mar",
+        "year": "2026"
+      },
+      "images": [
+        {"image": "/images/gallery/bingo/649074799_877498175271335_4475423010285886480_n.jpg" },
+        {"image": "/images/gallery/bingo/648576246_877498531937966_4505607290573262248_n.jpg" },
+        {"image": "/images/gallery/bingo/649119177_877498195271333_4879763591950043016_n.jpg" },
+        {"image": "/images/gallery/bingo/648855704_877497901938029_8230011119644879960_n.jpg" },
+        {"image": "/images/gallery/bingo/649137740_877498278604658_7015092834116847367_n.jpg" },
+        {"image": "/images/gallery/bingo/649108225_877497971938022_2032791747929401409_n.jpg" },
+        {"image": "/images/gallery/bingo/648941074_877498115271341_3076886472773111192_n.jpg" },
+        {"image": "/images/gallery/bingo/648864912_877498181938001_5320395638866369419_n.jpg" },
+        {"image": "/images/gallery/bingo/649685237_877498548604631_2295543709049295911_n.jpg" },
+        {"image": "/images/gallery/bingo/649192811_877498491937970_3805165916344290513_n.jpg" },
+        {"image": "/images/gallery/bingo/649663932_877498451937974_706569804078186017_n.jpg" },
+        {"image": "/images/gallery/bingo/648850857_877498568604629_2837909925251320561_n.jpg" },
+        {"image": "/images/gallery/bingo/648941078_877498241937995_5119839040459924789_n.jpg" }
+      ]
+    },
   ],
   "contact": {
     "eyebrow": "Have Photos to Share?",
