@@ -10,11 +10,62 @@
   },
   "upcoming": {
     "eyebrow": "Upcoming",
-    "title": "Save the Date!"
+    "title": "Save the Date!",
+    "events": [
+      {
+        "eventName": "Gift of Life Donor Dash 2027",
+        "eventDate": {
+          "day": "18",
+          "month": "Apr",
+          "year": "2027"
+        },
+        "eventTime": {
+          "hour": "8:00",
+          "ampm": "AM"
+        },
+        "eventDescription": "Come on out and join the Shousky Sailors as we honor Ronnie during the 30th Annual Gift of Life Donor Dash!",
+        "eventVenue": "Marine Parade Grounds at The Philadelphia Navy Yard",
+        "venueAddress": "4747 S Broad St, Philadelphia, PA 19112"
+      }
+    ]
   },
   "past": {
     "eyebrow": "Past",
     "title": "Thanks for Coming!",
+    "events": [
+      {
+        "eventName": "Cornhole Tournament",
+        "eventDate": {
+          "day": "17",
+          "month": "Oct",
+          "year": "2026"
+        }
+      },
+      {
+        "eventName": "Gift of Life Phillies Game 2026",
+        "eventDate": {
+          "day": "22",
+          "month": "Aug",
+          "year": "2026"
+        }
+      },
+      {
+        "eventName": "Gift of Life Donor Dash 2026",
+        "eventDate": {
+          "day": "26",
+          "month": "Apr",
+          "year": "2026"
+        }
+      },
+      {
+        "eventName": "Bingo Fundraiser 2026",
+        "eventDate": {
+          "day": "07",
+          "month": "Mar",
+          "year": "2026"
+        }
+      }
+    ],
     "buttonText": "See Photos from Our Events",
     "buttonLink": "/gallery/"
   },
