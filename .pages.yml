@@ -755,3 +755,47 @@ content:
           - name: buttonLink
             label: Button Link
             type: string
+  # FAQ Page
+  - name: faq
+    label: FAQ
+    type: file
+    path: _data/faq.json
+    format: json
+    fields:
+      # Webpage
+      - name: webpage
+        label: Webpage
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+      # Hero
+      - name: hero
+        label: Hero Section
+        type: object
+        fields:
+          - name: eyebrow
+            label: Eyebrow
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+      - name: faqs
+        label: Add a Custom FAQ
+        type: object
+        fields:
+          - name: question
+            label: Question
+            type: string
+            description: Make sure to include a question mark at the end.
+          - name: answer
+            label: Answer
+            type: text
+            description: To include linked text in an answer or edit existing default FAQs, contact Regan.
