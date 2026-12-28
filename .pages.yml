@@ -39,6 +39,11 @@ media:
     input: images/sponsors
     output: /images/sponsors
 
+  - name: forms
+    label: Forms
+    input: forms
+    output: /forms
+
 content:
   # Global
   - name: global
@@ -932,6 +937,11 @@ content:
               - name: steps
                 label: Steps
                 type: text
+              - name: form
+                label: Nomination Form
+                type: file
+                options:
+                  media: forms
           - name: notAccepting
             label: Not Accepting Subsection
             type: object
