@@ -13,7 +13,7 @@
     "title": "Founded in 2024",
     "description": {
       "paragraphOne": "Founded in 2024 following the loss of Ronnie, the Ronald Albert Shousky III Memorial Scholarship continues the positivity, love, encouragement, and kindness Ronnie shared towards others.",
-      "paragraphTwo": "Ronnie had a positive impact he had on everyone he met, and this scholarship proudly carries his legacy forward."
+      "paragraphTwo": "Ronnie had a positive impact on everyone he met, and this scholarship proudly carries his legacy forward."
     },
     "timeline": [
       {
@@ -40,7 +40,8 @@
       "paragraphTwo": "\"Find Your Hill\" represents the challenges each person must face and overcome. Ronnie didn't see obstacles as roadblocks, but rather opportunities to grow stronger. This scholarship supports students who are willing to do the work, persevere through adversity, and rise to the challenge, just as Ronnie did. Through this scholarship, his values live on, not just in memory, but in action."
     },
     "art": {
-      "image": "/images/ronnie/ronnie-portrait.JPEG"
+      "image": "/images/ronnie/ronnie-portrait.JPEG",
+      "alt": "Ronald Albert Shousky III"
     }
   },
   "purpose": {
