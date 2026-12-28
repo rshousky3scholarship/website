@@ -4,11 +4,12 @@ permalink: /faq/
 
 <!DOCTYPE html>
 <html lang="en">
+{% assign faq = site.data.faq %}
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FAQ | Ronald A. Shousky III Memorial Scholarship</title>
-<meta name="description" content="Frequently asked questions about the Ronald A. Shousky III Memorial Scholarship.">
+<title>{{ faq.webpage.title | escape }}</title>
+<meta name="description" content="{{ faq.webpage.description | escape }}">
 <link rel="icon" type="image/png" href="/images/logos/favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/logos/icon-apple-touch.jpg">
 <link rel="stylesheet" href="/css/style.css">
@@ -21,19 +22,16 @@ permalink: /faq/
 <header class="site-header" id="site-header"></header>
 
 <main>
-
+  <!-- HEOR -->
   <section class="hero" style="padding-bottom:0;">
     <div class="container" style="padding-bottom:0px;">
-      <span class="eyebrow">FAQ</span>
-      <h1>Frequently asked questions.</h1>
-      <p class="lead">Everything you need to know about applying, nominating, donating, and getting involved. Don't see your question? Reach out below.</p>
+      <span class="eyebrow">{{ faq.hero.eyebrow | escape }}</span>
+      <h1>{{ faq.hero.title | escape }}</h1>
+      <p class="lead">{{ faq.hero.description | escape }}</p>
     </div>
   </section>
 
-  <!--div class="hill-divider">
-    <svg viewBox="0 0 1200 48" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30 L200 10 L400 34 L600 6 L800 28 L1000 12 L1200 30 L1200 48 L0 48 Z" fill="#EEE7D4"/></svg>
-  </div-->
-
+  <!-- FAQ ITEMS -->
   <section class="section-alt" style="padding: 35px">
     <div class="container" style="max-width:820px;">
 
@@ -97,6 +95,20 @@ permalink: /faq/
         </div></div>
       </div>
 
+      {% if faq.faqs != empty %}
+      {% for item in faq.faqs %}
+      <div class="faq-item">
+        <button class="faq-question">
+          {{ item.question | escape }}
+          <span class="plus">+</span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          {{ item.answer | escape }}
+        </div></div>
+      </div>
+      {% endfor %}
+      {% endif %}
+      
     </div>
   </section>
 
@@ -140,7 +152,6 @@ permalink: /faq/
       </div>
     </div>
   </section>
-
 </main>
 
 <footer class="site-footer" id="site-footer"></footer>
