@@ -794,7 +794,7 @@ content:
         list:
           min: 1
           collapsible:
-            summary: "{groupName}"
+            summary: "{eventName}"
         fields:
           - name: eventName
             label: Event Name
