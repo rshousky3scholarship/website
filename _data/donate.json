@@ -1,0 +1,33 @@
+{
+  "webpage": {
+    "title": "Donate | Ronald A. Shousky III Memorial Scholarship",
+    "description": "Support the Ronald A. Shousky III Memorial Scholarship. Donate online or by mail."
+  },
+  "hero": {
+    "eyebrow": "Donate",
+    "title": "Make a difference today.",
+    "description": "Your generosity directly supports students who deserve the opportunity to pursue a Catholic education."
+  },
+  "online": {
+    "eyebrow": "Give Online",
+    "title": "Donate to Support",
+    "description": "Click below to make a secure online donation through Venmo.",
+    "buttonText": "Donate Online",
+    "buttonLink": "https://venmo.com/u/RonaldAlbert-ShouskyIII"
+  },
+  "mail": {
+    "eyebrow": "Give by Mail",
+    "title": "Donation Checks Can Be Sent To:"
+  },
+  "impact": {
+    "eyebrow": "Your Impact",
+    "title": "Where Your Gift Goes",
+    "description": "Donations fund tuition assistance for students pursuing a Catholic high school education, and help cover the costs of hosting our community fundraising events throughout the year!"
+  },
+  "contact": {
+    "eyebrow": "Prefer to Ask First?",
+    "title": "We're happy to answer any questions about giving.",
+    "buttonText": "Email Us",
+    "buttonLink": "mailto:rshousky3scholarship@gmail.com"
+  }
+}
