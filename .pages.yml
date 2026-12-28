@@ -1026,6 +1026,9 @@ content:
           - name: title
             label: Title
             type: string
+          - name: address
+            label: Street Address
+            type: text
       # Impact
       - name: impact
         label: Impact Section
