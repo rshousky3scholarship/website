@@ -670,6 +670,7 @@ content:
               - name: venueAddress
                 label: Venue Address
                 type: string
+                description: Address, City, State 00000
       # Upcoming
       - name: past
         label: Past Event Section
