@@ -4,13 +4,14 @@ permalink: /donate/
 
 <!DOCTYPE html>
 <html lang="en">
+{% assign donate = site.data.donate %}
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Donate | Ronald A. Shousky III Memorial Scholarship</title>
-<meta name="description" content="Support the Ronald A. Shousky III Memorial Scholarship. Donate online or by mail.">
-<link rel="icon" type="image/png" href="/images/logos/favicon.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/images/logos/icon-apple-touch.jpg">
+<title>{{ donate.webpage.title | escape }}</title>
+<meta name="description" content="{{ donate.webpage.description | escape }}">
+<link rel="icon" type="image/png" href="{{ site.data.global.icons.favicon | relative_url | escape }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ site.data.global.icons.appleTouch | relative_url | escape }}">
 <link rel="stylesheet" href="/css/style.css">
 <script src="/js/global.js" defer></script>
 </head>
@@ -19,51 +20,44 @@ permalink: /donate/
 <header class="site-header" id="site-header"></header>
 
 <main>
-
+  <!-- HERO -->
   <section class="hero" style="padding-bottom:0;">
     <div class="container" style="padding-bottom:0;">
-      <span class="eyebrow">Donate</span>
-      <h1>Make a difference today.</h1>
-      <p class="lead">Your generosity directly supports students who deserve the opportunity to pursue a Catholic education.</p>
+      <span class="eyebrow">{{ donate.hero.eyebrow | escape }}</span>
+      <h1>{{ donate.hero.title | escape }}</h1>
+      <p class="lead">{{ donate.hero.description | escape }}</p>
     </div>
   </section>
 
-  <!--div class="hill-divider">
-    <svg viewBox="0 0 1200 48" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30 L200 10 L400 34 L600 6 L800 28 L1000 12 L1200 30 L1200 48 L0 48 Z" fill="#EEE7D4"/></svg>
-  </div-->
-
+  <!-- DONATE -->
   <section class="section-alt" style="padding: 35px;">
     <div class="container">
       <div class="grid grid-2" style="align-items:start;">
 
         <div class="card">
-          <span class="eyebrow">Give Online</span>
-          <h3>Donate to Support</h3>
-          <p class="small">Click below to make a secure online donation through Venmo.</p>
-          <a href="https://venmo.com/u/RonaldAlbert-ShouskyIII" target="_blank" class="btn btn-primary">Donate Online</a>
+          <span class="eyebrow">{{ donate.online.eyebrow | escape }}</span>
+          <h3>{{ donate.online.title | escape }}</h3>
+          <p class="small">{{ donate.online.description | escape }}</p>
+          <a href="{{ donate.online.buttonLink | escape }}" target="_blank" class="btn btn-primary">{{ donate.online.buttonText | escape }}</a>
         </div>
 
         <div class="check-card">
-          <span class="eyebrow" style="color:var(--gold-pale);">Give by Mail</span>
-          <h3 style="color:#fff;">Donation checks can be sent to:</h3>
-          <p class="addr">
-            Ronald A. Shousky III Memorial Scholarship<br>
-            4608 Salmon St<br>
-            Philadelphia, PA 19137
-          </p>
+          <span class="eyebrow" style="color:var(--gold-pale);">{{ donate.mail.eyebrow | escape }}</span>
+          <h3 style="color:#fff;">{{ donate.mail.title | escape }}</h3>
+          <p class="addr" style="white-space: pre-line">{{ donate.mail.address | escape }}</p>
         </div>
 
       </div>
     </div>
   </section>
 
+  <!-- IMPACT -->
   <section>
     <div class="container">
       <div class="section-head center" style="margin-bottom: 0;">
-        <span class="eyebrow">Your Impact</span>
-        <h2>Where Your Gift Goes</h2>
-        <p>Donations fund tuition assistance for students pursuing a Catholic high school education, 
-          and help cover the costs of hosting our community fundraising events throughout the year!</p>
+        <span class="eyebrow">{{ donate.impact.eyebrow | escape }}</span>
+        <h2>{{ donate.impact.title | escape }}</h2>
+        <p>{{ donate.impact.description | escape }}</p>
       </div>
       <!--div class="impact-strip text-center" style="justify-content:center;">
         <div class="impact-item">
@@ -82,14 +76,14 @@ permalink: /donate/
     </div>
   </section>
 
+  <!-- CONTACT -->
   <section class="section-dark text-center">
     <div class="container">
-      <span class="eyebrow">Prefer to Ask First?</span>
-      <h2>We're happy to answer any questions about giving.</h2>
-      <a href="mailto:rshousky3scholarship@gmail.com" class="btn btn-gold" style="margin-top:0.6em;">Email Us</a>
+      <span class="eyebrow">{{ donate.contact.eyebrow | escape }}</span>
+      <h2>{{ donate.contact.title | escape }}</h2>
+      <a href="{{ donate.contact.buttonLink | escape }}" class="btn btn-gold" style="margin-top:0.6em;">{{ donate.contact.buttonText | escape }}</a>
     </div>
   </section>
-
 </main>
 
 <footer class="site-footer" id="site-footer"></footer>
