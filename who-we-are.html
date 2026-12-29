@@ -55,9 +55,9 @@ permalink: /who-we-are/
   <section class="section-alt">
     <div class="container">
       <div class="grid grid-2" style="align-items:start;">
-        <div>
+        <div style="max-width: 60ch">
           <h2>{{ whoWeAre.bio.title | escape }}</h2>
-          <p style="max-width: 60ch">{{ whoWeAre.bio.description.paragraphOne | escape }}<br><br>{{ whoWeAre.bio.description.paragraphTwo | escape }}</p>
+          <p>{{ whoWeAre.bio.description.paragraphOne | escape }}<br><br>{{ whoWeAre.bio.description.paragraphTwo | escape }}</p>
         </div>
         <div class="hero-art">
           <img src="{{ whoWeAre.bio.art.image | relative_url | escape }}" alt="{{ whoWeAre.bio.art.alt | relative_url | escape }}">
