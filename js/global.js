@@ -88,7 +88,7 @@ function renderFooter(activeKey) {
             <li><a href="mailto:{{ footer.email | escape }}">{{ footer.email | escape }}</a></li>
             <li>{{ footer.address | escape }}</li>
             {% for link in footer.externalLinks %}
-            <li><a href="{{ link.link | escape }}">{{ link.displayText | escape }}</a></li>
+            <li><a href="{{ link.link | escape }}" target="_blank">{{ link.displayText | escape }}</a></li>
             {% endfor %}
           </ul>
         </div>
