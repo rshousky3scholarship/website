@@ -12,32 +12,31 @@
     "eyebrow": "Our History",
     "title": "Founded in 2024",
     "description": {
-      "paragraphOne": "Founded in 2024 following the loss of Ronnie, the Ronald Albert Shousky III Memorial Scholarship continues the positivity, love, encouragement, and kindness Ronnie shared towards others.",
-      "paragraphTwo": "Ronnie had a positive impact on everyone he met, and this scholarship proudly carries his legacy forward."
+      "paragraphOne": "Following the loss of Ronnie, the Ronald A. Shousky III Memorial Scholarship was established to honor Ronnie's life and the lasting impact he had on everyone around him. Through this organization, the positivity, love, encouragement, and kindness Ronnie shared with others are carried on."
     },
     "timeline": [
       {
-        "time": "2024",
-        "title": "The scholarship is founded",
-        "description": "Ronnie's family established the fund in Ronnie's memory, setting out to help students pursuing a Catholic high school education."
+        "time": "Late 2024",
+        "title": "Our Founding",
+        "description": "Ronnie's family established the fund in Ronnie's memory, setting out to help students who embody his character and are pursuing a Catholic education."
       },
       {
-        "time": "2024 - Today",
-        "title": "Community support grows",
-        "description": "Sponsors like Stock's Bakery, along with family, friends, and loved ones, help expand the fund's reach every year."
+        "time": "Early 2025",
+        "title": "The First Five",
+        "description": "The first round of applications are in and the first ever recipients of the scholarship are chosen and presented with the award at their schools."
       },
       {
-        "time": "Ongoing",
-        "title": "Students carry the legacy forward",
-        "description": "Each scholarship awarded is a continuation of Ronnie's legacy of faith, compassion, service, and resilience."
+        "time": "Today",
+        "title": "Ronnie's Legacy is Carried Forward",
+        "description": "Sponsors like Stock's Bakery, along with family, friends, and loved ones, help expand the fund's reach every year. Each scholarship awarded is a continuation of Ronnie's legacy of faith, compassion, service, and resilience."
       }
     ]
   },
   "bio": {
     "title": "Ronnie's Story",
     "description": {
-      "paragraphOne": "The Ronald A. Shousky III Memorial Scholarship was established to honor Ronnie's life and the lasting impact he had on everyone around him. Ronnie believed in showing up for others, doing good quietly, and facing life's challenges with determination, humility, and heart.",
-      "paragraphTwo": "\"Find Your Hill\" represents the challenges each person must face and overcome. Ronnie didn't see obstacles as roadblocks, but rather opportunities to grow stronger. This scholarship supports students who are willing to do the work, persevere through adversity, and rise to the challenge, just as Ronnie did. Through this scholarship, his values live on, not just in memory, but in action."
+      "paragraphOne": "Ronald \"Ronnie\" Albert Shousky, III, a dedicated Master of Arms 2nd Class Petty Officer in the United States Navy, passed suddenly on September 18, 2024. He was 27 years old. Ronnie believed in showing up for others, doing good quietly, and facing life's challenges with determination, humility, and heart. He had a positive impact on everyone he met, and this scholarship proudly carries his legacy forward.",
+      "paragraphTwo": "\"Find Your Hill\", a mantra in Ronnie's life, represents the challenges each person must face and overcome. Ronnie didn't see obstacles as roadblocks, but rather opportunities to grow stronger. This scholarship supports students who are willing to do the work, persevere through adversity, and rise to the challenge, just as Ronnie did. Through this scholarship, his values live on, not just in memory, but in action."
     },
     "art": {
       "image": "/images/ronnie/ronnie-portrait.JPEG",
