@@ -69,16 +69,18 @@ permalink: /events/
     <div class="container">
       <span class="eyebrow">{{ events.past.eyebrow | escape }}</span>
       <h2 style="margin-bottom:1em;">{{ events.past.title | escape }}</h2>
-      {% for event in events.past.events %}
-        <div class="event-card event-past" style="grid-template-columns:1fr;">
-          <div class="event-body">
-            <span class="badge-past">{{ event.eventDate.month | escape }} {{ event.eventDate.day | escape }} {{ event.eventDate.year | escape }}</span>
-            <h3>{{ event.eventName | escape }}</h3>
-            <p class="small">{{ event.eventDescription | escape }}</p>
+      <div class="grid grid-2">
+        {% for event in events.past.events %}
+          <div class="event-card event-past" style="grid-template-columns:1fr;">
+            <div class="event-body">
+              <span class="badge-past">{{ event.eventDate.month | escape }} {{ event.eventDate.day | escape }} {{ event.eventDate.year | escape }}</span>
+              <h3>{{ event.eventName | escape }}</h3>
+              <p class="small">{{ event.eventDescription | escape }}</p>
+            </div>
           </div>
-        </div>
-      {% endfor %}
-      <p style="margin-top:24px;"><a href="{{ events.past.buttonLink | escape }}" class="btn btn-outline">{{ events.past.buttonText | escape }}</a></p>
+        {% endfor %}
+        <p style="margin-top:24px;"><a href="{{ events.past.buttonLink | escape }}" class="btn btn-outline">{{ events.past.buttonText | escape }}</a></p>
+      </div>
     </div>
   </section>
 
