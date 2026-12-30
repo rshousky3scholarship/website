@@ -576,7 +576,7 @@ content:
               - name: otherSchool
                 label: Other School Name
                 type: string
-                description: Only fill out if student is coming from a non-Catholic school that isn't listed in the previous field. Otherwise leave this blank. Do not fill out both fields.
+                description: If a student is from a non-Catholic school that isn't listed in the previous field, select "Other" in the previous field and enter the school name here. Otherwise leave this blank.
               - name: description
                 label: Description
                 type: string
