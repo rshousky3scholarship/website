@@ -55,7 +55,7 @@ document.fonts.ready.then(fitSchoolNames);
             alt="Image of {{ student.studentName | escape }}">
           {% if student.schoolName == "Other" %}
           <span class="recipient-school">{{ student.otherSchool | escape }}</span>
-          {% elseif student.schoolName != empty %}
+          {% elsif student.schoolName != empty %}
           <span class="recipient-school">{{ student.schoolName | escape }}</span>
           {% endif %}
           <h3>{{ student.studentName | escape }}</h3>
