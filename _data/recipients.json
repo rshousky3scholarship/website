@@ -30,11 +30,15 @@
         },
         {
           "studentName": "Nolan Minch",
+          "schoolName": "Other",
+          "otherSchool": "Franklin Towne Charter Elementary School",
           "description": "Nolan will be attending Father Judge High School for Boys!",
           "image": "/images/recipients/2024/nolan_minch.jpg"
         },
         {
           "studentName": "Taylor Dipasquale",
+          "schoolName": "Other",
+          "otherSchool": "Franklin Towne Charter Elementary School",
           "description": "Taylor will be attending St. Hubert High School for Girls!",
           "image": "/images/recipients/2024/taylor_dipasquale.jpg"
         },
