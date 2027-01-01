@@ -51,10 +51,11 @@ document.fonts.ready.then(fitSchoolNames);
       <div class="grid grid-3 recipients-grid" style="margin-bottom: 48px;">
       {% for student in item.students %}
         <div class="recipient-card">
-          {% if student.image == empty %}
-          <img src="/images/recipients/38910a2a8d615cf8ca485212e8f1e592.jpg" alt="Recipient Placeholder Image">
-          {% else %}
+          {assign photo = student.image | default: "" | strip %}
+          {% if photo != "" %}
           <img src="{{ student.image | relative_url | escape }}" alt="Image of {{ student.studentName | escape }}">
+          {% else %}
+          <img src="/images/recipients/38910a2a8d615cf8ca485212e8f1e592.jpg" alt="Recipient Placeholder Image">
           {% endif %}
           {% if student.schoolName == "Other" %}
           <span class="recipient-school">{{ student.otherSchool | escape }}</span>
