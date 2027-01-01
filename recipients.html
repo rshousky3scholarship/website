@@ -58,7 +58,7 @@ document.fonts.ready.then(fitSchoolNames);
           {% endif %}
           {% if student.schoolName == "Other" %}
           <span class="recipient-school">{{ student.otherSchool | escape }}</span>
-          {% elsif student.schoolName != empty %}
+          {% elsif %}
           <span class="recipient-school">{{ student.schoolName | escape }}</span>
           {% endif %}
           <h3>{{ student.studentName | escape }}</h3>
